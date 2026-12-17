@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  html.dark body {
+    background-color: #020617;
+    color: #f1f5f9;
+  }
+
+  html.dark .bg-white {
+    background-color: #0f172a;
+  }
+
+  html.dark .bg-slate-50 {
+    background-color: #020617;
+  }
+
+  html.dark .bg-slate-50\/60,
+  html.dark .bg-slate-50\/70,
+  html.dark .bg-slate-100 {
+    background-color: #1e293b;
+  }
+
+  html.dark .text-slate-900 {
+    color: #f8fafc;
+  }
+
+  html.dark .text-slate-800 {
+    color: #e2e8f0;
+  }
+
+  html.dark .text-slate-700 {
+    color: #cbd5e1;
+  }
+
+  html.dark .text-slate-600,
+  html.dark .text-slate-500 {
+    color: #94a3b8;
+  }
+
+  html.dark .border-slate-200,
+  html.dark .border-slate-300 {
+    border-color: #334155;
+  }
+
+  html.dark input,
+  html.dark select,
+  html.dark textarea {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #334155;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+  }
+}
+

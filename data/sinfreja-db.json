@@ -1,0 +1,2836 @@
+{
+  "schools": [
+    {
+      "id": "sch-1",
+      "name": "1-sonli IDUM (Toshkent shahar)",
+      "district": "Chilonzor tumani",
+      "address": "Bunyodkor ko‘chasi, 14-uy",
+      "director": "Nilufar Maxmudova",
+      "isActive": true
+    },
+    {
+      "id": "sch-2",
+      "name": "24-sonli umumta’lim maktabi",
+      "district": "Yunusobod tumani",
+      "address": "Amir Temur shoh ko‘chasi, 42-uy",
+      "director": "Shavkat Yo‘ldoshev",
+      "isActive": true
+    }
+  ],
+  "activeSchoolId": "sch-2",
+  "users": [
+    {
+      "id": "usr-admin",
+      "fullName": "Nilufar Maxmudova",
+      "email": "admin@sinfreja.uz",
+      "passwordHash": "scrypt$f03a6037892e09272d2b4c66b8b858d9$e95af621586a6f0ca236b90b56abc0d1b282a531d9503f0bae6584d4937c08c6e5ad44deeda8af28aa2e4f29bcaee1421d53d33907598d806ccfa2733df7cc75",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2025-09-01"
+    },
+    {
+      "id": "usr-tch-1",
+      "fullName": "Olimjon Karimov",
+      "email": "olimjon@sinfreja.uz",
+      "passwordHash": "scrypt$3693f741971e1f31c2035b91eab28f6b$dc9642202905b14a81a086f77acd183952d1933ca8cdfe2afb068b04efc8d4dc928741b57f3f31a3a8b2fe4e140ffe0bc97b48a6712d1885a9bcf6347ad2a2b6",
+      "role": "teacher",
+      "isActive": true,
+      "createdAt": "2025-09-01"
+    },
+    {
+      "id": "usr-tch-2",
+      "fullName": "Malika Raximova",
+      "email": "malika@sinfreja.uz",
+      "passwordHash": "scrypt$c42f536012771b82b71f5b4b18bd0b46$b03078b8a75eb6dcc2a65aad1c4a1450aa0a8d2e3afde172554c01fbfe2eb5b6fa1b264af2d56368e2a4a964573775f5d53c9a5e6ac96e9614394db691afa1eb",
+      "role": "teacher",
+      "isActive": true,
+      "createdAt": "2025-09-01"
+    },
+    {
+      "id": "usr-stu-1",
+      "fullName": "Azizbek Qodirov",
+      "email": "azizbek@sinfreja.uz",
+      "passwordHash": "scrypt$12420eda005fd94e06a8c1f2758d4d0f$8e4ff836a9a1d27a6d502f72408d07e00361b668657f697a1b25b7c13a2e6d4b465d55bee0bddc4eb7d1ce6f50dc965670cf1d0e669b2f2e8528baad07bb7a63",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2025-09-01",
+      "linkedStudentId": "stu-1"
+    },
+    {
+      "id": "usr-stu-2",
+      "fullName": "Madina Sobirova",
+      "email": "madina@sinfreja.uz",
+      "passwordHash": "h256_90a75982a4e26f7b",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2025-09-01",
+      "linkedStudentId": "stu-2"
+    },
+    {
+      "id": "usr-stu-3",
+      "fullName": "Jasur Alimov",
+      "email": "jasur@sinfreja.uz",
+      "passwordHash": "h256_90a75982a4e26f7b",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2025-09-01",
+      "linkedStudentId": "stu-3"
+    },
+    {
+      "id": "usr-stu-4",
+      "fullName": "Sardor Ismoilov",
+      "email": "sardor@sinfreja.uz",
+      "passwordHash": "h256_90a75982a4e26f7b",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2025-09-01",
+      "linkedStudentId": "stu-4"
+    },
+    {
+      "id": "usr-stu-5",
+      "fullName": "Kamron Yusupov",
+      "email": "kamron@sinfreja.uz",
+      "passwordHash": "h256_90a75982a4e26f7b",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2025-09-01",
+      "linkedStudentId": "stu-5"
+    },
+    {
+      "id": "usr-parent-1",
+      "fullName": "Shaxnoza Qodirova",
+      "email": "otaona@sinfreja.uz",
+      "passwordHash": "scrypt$2138ae27ba26af8d8bc92028cdf2868c$6def8abe30f79d67fb848dd7c9cb559c5d9bc8ca6148bb0ccaa302e7f415c5ffdb5190dc56cfc8e8244e98c68720674ba3e8ccb572edd96d0c70a76e18113cee",
+      "role": "parent",
+      "isActive": true,
+      "createdAt": "2025-09-01",
+      "linkedStudentId": "stu-1"
+    },
+    {
+      "id": "usr-stu-6",
+      "fullName": "Sevara Mirzayeva",
+      "email": "sevara.mirzayeva.ss0902@sinfreja.uz",
+      "passwordHash": "h256_90a75982a4e26f7b",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-12-15",
+      "linkedStudentId": "stu-6"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "tch-1",
+      "userId": "usr-tch-1",
+      "fullName": "Olimjon Karimov",
+      "specialization": "Matematika va Informatika"
+    },
+    {
+      "id": "tch-2",
+      "userId": "usr-tch-2",
+      "fullName": "Malika Raximova",
+      "specialization": "Fizika va Astronomiya"
+    },
+    {
+      "id": "tch-3",
+      "userId": "usr-tch-3",
+      "fullName": "Dilnoza Tursunova",
+      "specialization": "Ingliz tili"
+    },
+    {
+      "id": "tch-4",
+      "userId": "usr-tch-4",
+      "fullName": "Gulnora Sadullayeva",
+      "specialization": "Ona tili va Tarix"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-math",
+      "name": "Matematika"
+    },
+    {
+      "id": "sub-phys",
+      "name": "Fizika"
+    },
+    {
+      "id": "sub-eng",
+      "name": "Ingliz tili"
+    },
+    {
+      "id": "sub-uzb",
+      "name": "Ona tili va adabiyot"
+    },
+    {
+      "id": "sub-inf",
+      "name": "Informatika"
+    },
+    {
+      "id": "sub-hist",
+      "name": "Tarix"
+    }
+  ],
+  "classSubjects": [
+    {
+      "id": "cs-1",
+      "classId": "cls-8a",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1"
+    },
+    {
+      "id": "cs-2",
+      "classId": "cls-8a",
+      "subjectId": "sub-phys",
+      "teacherId": "tch-2"
+    },
+    {
+      "id": "cs-3",
+      "classId": "cls-8a",
+      "subjectId": "sub-eng",
+      "teacherId": "tch-3"
+    },
+    {
+      "id": "cs-4",
+      "classId": "cls-8a",
+      "subjectId": "sub-uzb",
+      "teacherId": "tch-4"
+    },
+    {
+      "id": "cs-5",
+      "classId": "cls-8a",
+      "subjectId": "sub-inf",
+      "teacherId": "tch-1"
+    },
+    {
+      "id": "cs-6",
+      "classId": "cls-9b",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1"
+    },
+    {
+      "id": "cs-7",
+      "classId": "cls-9b",
+      "subjectId": "sub-phys",
+      "teacherId": "tch-2"
+    },
+    {
+      "id": "cs-8",
+      "classId": "cls-9b",
+      "subjectId": "sub-eng",
+      "teacherId": "tch-3"
+    },
+    {
+      "id": "cs-9",
+      "classId": "cls-9b",
+      "subjectId": "sub-hist",
+      "teacherId": "tch-4"
+    }
+  ],
+  "classrooms": [
+    {
+      "id": "cls-8a",
+      "name": "8-A",
+      "roomNumber": "204",
+      "gradeLevel": "8-sinf",
+      "curator": "Olimjon Karimov",
+      "shift": "1-smena",
+      "capacity": 30,
+      "academicYear": "2025–2026",
+      "gradingScale": "bsb-chsb",
+      "subjectTeachers": [
+        {
+          "id": "st-1",
+          "subject": "Matematika",
+          "teacher": "Olimjon Karimov",
+          "subjectId": "sub-math",
+          "teacherId": "tch-1"
+        },
+        {
+          "id": "st-2",
+          "subject": "Fizika",
+          "teacher": "Malika Raximova",
+          "subjectId": "sub-phys",
+          "teacherId": "tch-2"
+        },
+        {
+          "id": "st-3",
+          "subject": "Ingliz tili",
+          "teacher": "Dilnoza Tursunova",
+          "subjectId": "sub-eng",
+          "teacherId": "tch-3"
+        },
+        {
+          "id": "st-4",
+          "subject": "Ona tili va adabiyot",
+          "teacher": "Gulnora Sadullayeva",
+          "subjectId": "sub-uzb",
+          "teacherId": "tch-4"
+        },
+        {
+          "id": "st-5",
+          "subject": "Informatika",
+          "teacher": "Olimjon Karimov",
+          "subjectId": "sub-inf",
+          "teacherId": "tch-1"
+        }
+      ],
+      "schoolId": "sch-1"
+    },
+    {
+      "id": "cls-9b",
+      "name": "9-B",
+      "roomNumber": "308",
+      "gradeLevel": "9-sinf",
+      "curator": "Malika Raximova",
+      "shift": "1-smena",
+      "capacity": 28,
+      "academicYear": "2025–2026",
+      "gradingScale": "bsb-chsb",
+      "subjectTeachers": [
+        {
+          "id": "st-6",
+          "subject": "Matematika",
+          "teacher": "Olimjon Karimov",
+          "subjectId": "sub-math",
+          "teacherId": "tch-1"
+        },
+        {
+          "id": "st-7",
+          "subject": "Fizika",
+          "teacher": "Malika Raximova",
+          "subjectId": "sub-phys",
+          "teacherId": "tch-2"
+        },
+        {
+          "id": "st-8",
+          "subject": "Ingliz tili",
+          "teacher": "Dilnoza Tursunova",
+          "subjectId": "sub-eng",
+          "teacherId": "tch-3"
+        },
+        {
+          "id": "st-9",
+          "subject": "Tarix",
+          "teacher": "Gulnora Sadullayeva",
+          "subjectId": "sub-hist",
+          "teacherId": "tch-4"
+        }
+      ],
+      "schoolId": "sch-1"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu-1",
+      "userId": "usr-stu-1",
+      "classroomId": "cls-8a",
+      "fullName": "Azizbek Qodirov",
+      "studentCode": "SS-0801",
+      "birthYear": 2011,
+      "status": "active",
+      "parentPhone": "+998 90 123 45 67",
+      "attendance": "keldi",
+      "averageGrade": 92,
+      "seatRow": 1,
+      "seatCol": 1,
+      "notes": "Olimpiada guruhida faol qatnashadi."
+    },
+    {
+      "id": "stu-2",
+      "userId": "usr-stu-2",
+      "classroomId": "cls-8a",
+      "fullName": "Madina Sobirova",
+      "studentCode": "SS-0802",
+      "birthYear": 2011,
+      "status": "active",
+      "parentPhone": "+998 90 234 56 78",
+      "attendance": "keldi",
+      "averageGrade": 88,
+      "seatRow": 1,
+      "seatCol": 2,
+      "notes": "Ingliz tili va adabiyotdan a’lochi."
+    },
+    {
+      "id": "stu-3",
+      "userId": "usr-stu-3",
+      "classroomId": "cls-8a",
+      "fullName": "Jasur Alimov",
+      "studentCode": "SS-0803",
+      "birthYear": 2011,
+      "status": "active",
+      "parentPhone": "+998 91 345 67 89",
+      "attendance": "keldi",
+      "averageGrade": 76,
+      "seatRow": 2,
+      "seatCol": 1,
+      "notes": "Amaliy mashg‘ulotlarda faol."
+    },
+    {
+      "id": "stu-4",
+      "userId": "usr-stu-4",
+      "classroomId": "cls-8a",
+      "fullName": "Sardor Ismoilov",
+      "studentCode": "SS-0804",
+      "birthYear": 2011,
+      "status": "active",
+      "parentPhone": "+998 93 456 78 90",
+      "attendance": "keldi",
+      "averageGrade": 81,
+      "seatRow": 2,
+      "seatCol": 2,
+      "notes": "Informatika loyihalariga qiziqadi."
+    },
+    {
+      "id": "stu-5",
+      "userId": "usr-stu-5",
+      "classroomId": "cls-9b",
+      "fullName": "Kamron Yusupov",
+      "studentCode": "SS-0901",
+      "birthYear": 2010,
+      "status": "active",
+      "parentPhone": "+998 94 567 89 01",
+      "attendance": "keldi",
+      "averageGrade": 85,
+      "seatRow": 1,
+      "seatCol": 1,
+      "notes": "Sinf sardori, fizika fanidan yaxshi natija ko‘rsatmoqda."
+    },
+    {
+      "id": "stu-6",
+      "classroomId": "cls-9b",
+      "fullName": "Sevara Mirzayeva",
+      "studentCode": "SS-0902",
+      "birthYear": 2010,
+      "status": "active",
+      "parentPhone": "+998 97 678 90 12",
+      "attendance": "sababli",
+      "averageGrade": 90,
+      "seatRow": 1,
+      "seatCol": 2,
+      "notes": "Fan to‘garaklarida muntazam qatnashadi."
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "id": "att-1",
+      "studentId": "stu-1",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-15",
+      "status": "keldi",
+      "markedBy": "Olimjon Karimov",
+      "updatedAt": "2026-12-15T08:35:00.000Z"
+    },
+    {
+      "id": "att-2",
+      "studentId": "stu-2",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-15",
+      "status": "keldi",
+      "markedBy": "Olimjon Karimov",
+      "updatedAt": "2026-12-15T08:35:00.000Z"
+    },
+    {
+      "id": "att-3",
+      "studentId": "stu-3",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-15",
+      "status": "kechikdi",
+      "markedBy": "Olimjon Karimov",
+      "updatedAt": "2026-12-15T08:40:00.000Z"
+    },
+    {
+      "id": "att-4",
+      "studentId": "stu-4",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-15",
+      "status": "keldi",
+      "markedBy": "Olimjon Karimov",
+      "updatedAt": "2026-12-15T08:35:00.000Z"
+    },
+    {
+      "id": "att-5",
+      "studentId": "stu-5",
+      "classId": "cls-9b",
+      "lessonDate": "2026-12-15",
+      "status": "keldi",
+      "markedBy": "Malika Raximova",
+      "updatedAt": "2026-12-15T08:35:00.000Z"
+    },
+    {
+      "id": "att-6",
+      "studentId": "stu-6",
+      "classId": "cls-9b",
+      "lessonDate": "2026-12-15",
+      "status": "sababli",
+      "markedBy": "Malika Raximova",
+      "updatedAt": "2026-12-15T08:35:00.000Z"
+    },
+    {
+      "id": "att-mxqbr1jp-8d8902",
+      "studentId": "stu-1",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-16",
+      "status": "keldi",
+      "markedBy": "Nilufar Maxmudova",
+      "updatedAt": "2026-12-16 16:08"
+    },
+    {
+      "id": "att-mxqbr1jp-aca487",
+      "studentId": "stu-2",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-16",
+      "status": "keldi",
+      "markedBy": "Nilufar Maxmudova",
+      "updatedAt": "2026-12-16 16:08"
+    },
+    {
+      "id": "att-mxqbr1jp-39b298",
+      "studentId": "stu-3",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-16",
+      "status": "keldi",
+      "markedBy": "Nilufar Maxmudova",
+      "updatedAt": "2026-12-16 16:08"
+    },
+    {
+      "id": "att-mxqbr1jp-1adcde",
+      "studentId": "stu-4",
+      "classId": "cls-8a",
+      "lessonDate": "2026-12-16",
+      "status": "keldi",
+      "markedBy": "Nilufar Maxmudova",
+      "updatedAt": "2026-12-16 16:08"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "classroomId": "cls-8a",
+      "day": "Du",
+      "period": 1,
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "subject": "Matematika",
+      "teacher": "Olimjon Karimov",
+      "room": "204",
+      "topic": "Kvadrat tenglamalar va diskriminant formulasi",
+      "textbookPage": "84-87-betlar",
+      "dailyHomework": "124–128-misollarni yechish"
+    },
+    {
+      "id": "les-2",
+      "classroomId": "cls-8a",
+      "day": "Du",
+      "period": 2,
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "subject": "Fizika",
+      "teacher": "Malika Raximova",
+      "room": "209",
+      "topic": "Elektr toki va Om qonuni",
+      "textbookPage": "62-65-betlar",
+      "dailyHomework": "14-§ savollariga javob yozish"
+    },
+    {
+      "id": "les-3",
+      "classroomId": "cls-8a",
+      "day": "Se",
+      "period": 1,
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "subject": "Ingliz tili",
+      "teacher": "Dilnoza Tursunova",
+      "room": "112",
+      "topic": "Present Perfect Continuous",
+      "textbookPage": "48-51-betlar",
+      "dailyHomework": "Workbook 5-mashq"
+    },
+    {
+      "id": "les-4",
+      "classroomId": "cls-8a",
+      "day": "Ch",
+      "period": 1,
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "subject": "Informatika",
+      "teacher": "Olimjon Karimov",
+      "room": "105",
+      "topic": "Python dasturlash tilida sikl operatorlari",
+      "textbookPage": "92-96-betlar",
+      "dailyHomework": "For sikli bo‘yicha 3 ta masala"
+    },
+    {
+      "id": "les-5",
+      "classroomId": "cls-8a",
+      "day": "Pa",
+      "period": 2,
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "subject": "Ona tili va adabiyot",
+      "teacher": "Gulnora Sadullayeva",
+      "room": "204",
+      "topic": "Qo‘shma gap turlari va tinish belgilari",
+      "textbookPage": "70-74-betlar",
+      "dailyHomework": "110-mashqni bajarish"
+    },
+    {
+      "id": "les-6",
+      "classroomId": "cls-8a",
+      "day": "Ju",
+      "period": 1,
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "subject": "Matematika",
+      "teacher": "Olimjon Karimov",
+      "room": "204",
+      "topic": "Viyet teoremasi va amaliy masalalar",
+      "textbookPage": "88-91-betlar",
+      "dailyHomework": "BSB tayyorgarlik testini ishlash"
+    },
+    {
+      "id": "les-7",
+      "classroomId": "cls-8a",
+      "day": "Sha",
+      "period": 1,
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "subject": "Fizika",
+      "teacher": "Malika Raximova",
+      "room": "209",
+      "topic": "Zanjir qismi uchun Om qonuni laborotoriya ishi",
+      "textbookPage": "66-68-betlar",
+      "dailyHomework": "Tajriba xulosasini rasmiylashtirish"
+    },
+    {
+      "id": "les-8",
+      "classroomId": "cls-9b",
+      "day": "Du",
+      "period": 1,
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "subject": "Matematika",
+      "teacher": "Olimjon Karimov",
+      "room": "308",
+      "topic": "Trigonometrik funksiyalarning xossalari",
+      "textbookPage": "102-106-betlar",
+      "dailyHomework": "201–205-misollar"
+    },
+    {
+      "id": "les-9",
+      "classroomId": "cls-9b",
+      "day": "Se",
+      "period": 2,
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "subject": "Fizika",
+      "teacher": "Malika Raximova",
+      "room": "308",
+      "topic": "Mexanik to‘lqinlar va tovush tezligi",
+      "textbookPage": "78-82-betlar",
+      "dailyHomework": "18-§ masalalarini yechish"
+    }
+  ],
+  "homeworks": [
+    {
+      "id": "hw-1",
+      "classroomId": "cls-8a",
+      "subject": "Matematika",
+      "title": "Kvadrat tenglamalar to‘plami",
+      "description": "Darslikning 85-betidagi 124–128-misollarni daftarga yechib topshiring.",
+      "dueDate": "2026-12-15",
+      "maxScore": 10,
+      "createdAt": "2026-12-15",
+      "submissions": {
+        "stu-1": {
+          "status": "topshirdi",
+          "score": 10,
+          "feedback": "A’lo, barcha bosqichlar to‘g‘ri."
+        },
+        "stu-2": {
+          "status": "topshirdi",
+          "score": 9,
+          "feedback": "Yaxshi ishlangan."
+        },
+        "stu-3": {
+          "status": "tekshirilmoqda"
+        },
+        "stu-4": {
+          "status": "kutilmoqda"
+        }
+      }
+    },
+    {
+      "id": "hw-2",
+      "classroomId": "cls-8a",
+      "subject": "Fizika",
+      "title": "Om qonuni bo‘yicha amaliy masalalar",
+      "description": "Zanjir qarshiligi va tok kuchini hisoblashga doir 5 ta masala.",
+      "dueDate": "2026-12-15",
+      "maxScore": 10,
+      "createdAt": "2026-12-15",
+      "submissions": {
+        "stu-1": {
+          "status": "topshirdi",
+          "score": 9,
+          "feedback": "Birliklar to‘g‘ri ko‘rsatilgan."
+        },
+        "stu-2": {
+          "status": "kutilmoqda"
+        },
+        "stu-3": {
+          "status": "topshirmadi"
+        },
+        "stu-4": {
+          "status": "topshirdi",
+          "score": 8
+        }
+      }
+    },
+    {
+      "id": "hw-3",
+      "classroomId": "cls-9b",
+      "subject": "Matematika",
+      "title": "Trigonometriya asosiy ayniyatlari",
+      "description": "Jadval qiymatlari yordamida ifodalarni soddalashtirish.",
+      "dueDate": "2026-12-15",
+      "maxScore": 10,
+      "createdAt": "2026-12-15",
+      "submissions": {
+        "stu-5": {
+          "status": "topshirdi",
+          "score": 9
+        },
+        "stu-6": {
+          "status": "topshirdi",
+          "score": 10
+        }
+      }
+    }
+  ],
+  "grades": [
+    {
+      "id": "grd-1",
+      "classroomId": "cls-8a",
+      "studentId": "stu-1",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "fb",
+      "score": 10,
+      "maxScore": 10,
+      "quarter": 2,
+      "date": "2026-12-15",
+      "comment": "Darsda faol qatnashdi"
+    },
+    {
+      "id": "grd-2",
+      "classroomId": "cls-8a",
+      "studentId": "stu-1",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "bsb",
+      "score": 46,
+      "maxScore": 50,
+      "quarter": 2,
+      "bsbNumber": 1,
+      "date": "2026-12-15",
+      "comment": "1-bob nazorat ishi"
+    },
+    {
+      "id": "grd-3",
+      "classroomId": "cls-8a",
+      "studentId": "stu-1",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "chsb",
+      "score": 37,
+      "maxScore": 40,
+      "quarter": 2,
+      "date": "2026-12-15",
+      "comment": "2-chorak yakuniy nazorat"
+    },
+    {
+      "id": "grd-4",
+      "classroomId": "cls-8a",
+      "studentId": "stu-1",
+      "subject": "Fizika",
+      "subjectId": "sub-phys",
+      "teacherId": "tch-2",
+      "assessmentType": "bsb",
+      "score": 44,
+      "maxScore": 50,
+      "quarter": 2,
+      "bsbNumber": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-5",
+      "classroomId": "cls-8a",
+      "studentId": "stu-2",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "bsb",
+      "score": 44,
+      "maxScore": 50,
+      "quarter": 2,
+      "bsbNumber": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-6",
+      "classroomId": "cls-8a",
+      "studentId": "stu-2",
+      "subject": "Ingliz tili",
+      "subjectId": "sub-eng",
+      "teacherId": "tch-3",
+      "assessmentType": "chsb",
+      "score": 36,
+      "maxScore": 40,
+      "quarter": 2,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-7",
+      "classroomId": "cls-8a",
+      "studentId": "stu-3",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "fb",
+      "score": 8,
+      "maxScore": 10,
+      "quarter": 2,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-8",
+      "classroomId": "cls-8a",
+      "studentId": "stu-3",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "bsb",
+      "score": 38,
+      "maxScore": 50,
+      "quarter": 2,
+      "bsbNumber": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-9",
+      "classroomId": "cls-8a",
+      "studentId": "stu-4",
+      "subject": "Informatika",
+      "subjectId": "sub-inf",
+      "teacherId": "tch-1",
+      "assessmentType": "bsb",
+      "score": 42,
+      "maxScore": 50,
+      "quarter": 2,
+      "bsbNumber": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-10",
+      "classroomId": "cls-9b",
+      "studentId": "stu-5",
+      "subject": "Fizika",
+      "subjectId": "sub-phys",
+      "teacherId": "tch-2",
+      "assessmentType": "bsb",
+      "score": 43,
+      "maxScore": 50,
+      "quarter": 2,
+      "bsbNumber": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "grd-11",
+      "classroomId": "cls-9b",
+      "studentId": "stu-6",
+      "subject": "Matematika",
+      "subjectId": "sub-math",
+      "teacherId": "tch-1",
+      "assessmentType": "chsb",
+      "score": 38,
+      "maxScore": 40,
+      "quarter": 2,
+      "date": "2026-12-15"
+    }
+  ],
+  "graphics": [
+    {
+      "id": "grp-1",
+      "classroomId": "cls-8a",
+      "title": "Kvadrat tenglama va parabola qatlamlari",
+      "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 540\" width=\"960\" height=\"540\">\n  <defs>\n    <linearGradient id=\"bg-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#f8fafc\" />\n      <stop offset=\"100%\" stop-color=\"#e0f2fe\" />\n    </linearGradient>\n  </defs>\n  <g id=\"background\">\n    <rect x=\"0\" y=\"0\" width=\"960\" height=\"540\" rx=\"20\" fill=\"url(#bg-grad)\" />\n    <circle cx=\"840\" cy=\"100\" r=\"140\" fill=\"#dbeafe\" opacity=\"0.6\" />\n    <circle cx=\"120\" cy=\"460\" r=\"110\" fill=\"#e0e7ff\" opacity=\"0.55\" />\n  </g>\n  <g id=\"title-header\">\n    <rect x=\"48\" y=\"36\" width=\"864\" height=\"84\" rx=\"14\" fill=\"#1e293b\" />\n    <text x=\"80\" y=\"76\" font-family=\"Inter, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#ffffff\">Matematika · Kvadrat tenglamalar sxemasi</text>\n    <text x=\"80\" y=\"102\" font-family=\"Inter, sans-serif\" font-size=\"14\" fill=\"#cbd5e1\">8-A sinf · Ko‘rgazmali dars qatlami (ax² + bx + c = 0)</text>\n  </g>\n  <g id=\"main-visual\">\n    <rect x=\"48\" y=\"144\" width=\"520\" height=\"270\" rx=\"16\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\" />\n    <line x1=\"88\" y1=\"360\" x2=\"528\" y2=\"360\" stroke=\"#94a3b8\" stroke-width=\"2\" />\n    <line x1=\"308\" y1=\"175\" x2=\"308\" y2=\"390\" stroke=\"#94a3b8\" stroke-width=\"2\" />\n    <path d=\"M 138 190 Q 308 420 478 190\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" />\n    <circle cx=\"222\" cy=\"360\" r=\"6\" fill=\"#059669\" />\n    <circle cx=\"394\" cy=\"360\" r=\"6\" fill=\"#059669\" />\n    <text x=\"200\" y=\"384\" font-family=\"monospace\" font-size=\"13\" fill=\"#059669\">x₁</text>\n    <text x=\"388\" y=\"384\" font-family=\"monospace\" font-size=\"13\" fill=\"#059669\">x₂</text>\n    <text x=\"72\" y=\"176\" font-family=\"Inter, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">Parabola grafigi va ildizlar</text>\n  </g>\n  <g id=\"info-card\">\n    <rect x=\"596\" y=\"144\" width=\"316\" height=\"270\" rx=\"16\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\" />\n    <text x=\"620\" y=\"182\" font-family=\"Inter, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\">Asosiy formulalar</text>\n    <rect x=\"620\" y=\"204\" width=\"268\" height=\"48\" rx=\"10\" fill=\"#eff6ff\" />\n    <text x=\"636\" y=\"233\" font-family=\"monospace\" font-size=\"16\" font-weight=\"700\" fill=\"#1d4ed8\">D = b² - 4ac</text>\n    <rect x=\"620\" y=\"268\" width=\"268\" height=\"56\" rx=\"10\" fill=\"#ecfdf5\" />\n    <text x=\"636\" y=\"301\" font-family=\"monospace\" font-size=\"15\" font-weight=\"700\" fill=\"#047857\">x₁,₂ = (-b ± √D) / 2a</text>\n    <text x=\"620\" y=\"356\" font-family=\"Inter, sans-serif\" font-size=\"13\" fill=\"#475569\">• D &gt; 0 bo‘lsa — 2 ta ildiz</text>\n    <text x=\"620\" y=\"380\" font-family=\"Inter, sans-serif\" font-size=\"13\" fill=\"#475569\">• D = 0 bo‘lsa — 1 ta ildiz</text>\n  </g>\n  <g id=\"footer\">\n    <rect x=\"48\" y=\"436\" width=\"864\" height=\"68\" rx=\"12\" fill=\"#f1f5f9\" stroke=\"#e2e8f0\" stroke-width=\"1.5\" />\n    <text x=\"74\" y=\"475\" font-family=\"Inter, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#334155\">Smart School · Interaktiv dars materiallari studiyasi</text>\n  </g>\n</svg>",
+      "createdAt": "2026-12-15",
+      "source": "shablon"
+    }
+  ],
+  "transfers": [],
+  "notifications": [
+    {
+      "id": "ntf-wk-mxqcm6ul-d07e",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "classroomName": "8-A",
+      "type": "haftalik_xulosa",
+      "title": "Haftalik ota-ona xulosasi · Azizbek Qodirov",
+      "message": "Azizbekning bu haftalik umumiy o‘zlashtirishi 92% (5-baho darajasi), va barcha darslarga o‘z vaqtida qatnashdi.",
+      "createdAt": "2026-12-16 16:32",
+      "read": false
+    },
+    {
+      "id": "ntf-mxqclfwj-8d87",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "classroomName": "8-A",
+      "type": "baho",
+      "title": "Yangi FB: Matematika",
+      "message": "Azizbek Qodirov Matematika fanidan 10/10 ball oldi (2026-12-16).",
+      "createdAt": "2026-12-16 16:31",
+      "read": false
+    },
+    {
+      "id": "ntf-wk-mxqcfcgw-1bc5",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "classroomName": "8-A",
+      "type": "haftalik_xulosa",
+      "title": "Haftalik ota-ona xulosasi · Azizbek Qodirov",
+      "message": "Azizbekning bu haftalik umumiy o‘zlashtirishi 92% (5-baho darajasi), va barcha darslarga o‘z vaqtida qatnashdi.",
+      "createdAt": "2026-12-16 16:26",
+      "read": false
+    },
+    {
+      "id": "ntf-mxqbr1k5-c1e68b",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "classroomName": "8-A",
+      "type": "baho",
+      "title": "Yangi FB: Matematika",
+      "message": "Azizbek Qodirov Matematika fanidan 9/10 ball oldi (2026-12-16).",
+      "createdAt": "2026-12-16 16:08",
+      "read": false
+    },
+    {
+      "id": "ntf-1",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "classroomName": "8-A",
+      "type": "baho",
+      "title": "Matematika · BSB bahosi kiritildi",
+      "message": "Azizbek Qodirov 1-BSB nazorat ishidan 46 / 50 ball to‘pladi.",
+      "createdAt": "2026-12-15T09:15:00.000Z",
+      "read": false
+    },
+    {
+      "id": "ntf-2",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "classroomName": "8-A",
+      "type": "davomat",
+      "title": "Bugungi davomat qayd etildi",
+      "message": "Azizbek Qodirov 1-para darsiga vaqtida keldi.",
+      "createdAt": "2026-12-15T08:35:00.000Z",
+      "read": true
+    }
+  ],
+  "practiceTests": [
+    {
+      "id": "tst-m-2026-12-1-fct2",
+      "title": "2026-yil Dekabr: Chiziqli va kvadrat funksiyalar",
+      "subject": "Matematika",
+      "classroomId": "all",
+      "difficulty": "orta",
+      "durationMinutes": 15,
+      "createdBy": "Smart School Oylik Tizim",
+      "createdAt": "2026-12-01",
+      "monthKey": "2026-12",
+      "isAutoMonthly": true,
+      "questions": [
+        {
+          "question": "y = 3x - 6 chiziqli funksiyaning grafigi OX o‘qini qaysi nuqtada kesib o‘tadi?",
+          "options": [
+            "(2; 0)",
+            "(0; -6)",
+            "(-2; 0)",
+            "(3; 0)"
+          ],
+          "correctIndex": 0,
+          "explanation": "OX o‘qini kesish nuqtasida y = 0 bo‘ladi: 3x - 6 = 0 => x = 2, nuqta (2; 0).",
+          "id": "q-m-2026-12-1-1-fct2"
+        },
+        {
+          "question": "y = x² - 4x + 7 parabolaning uchi koordinatalarini toping.",
+          "options": [
+            "(4; 7)",
+            "(-2; 19)",
+            "(2; 3)",
+            "(2; -3)"
+          ],
+          "correctIndex": 2,
+          "explanation": "x₀ = -b/(2a) = 4/2 = 2; y₀ = 2² - 4·2 + 7 = 3. Demak, uchi (2; 3).",
+          "id": "q-m-2026-12-1-2-fct2"
+        },
+        {
+          "question": "Agar f(x) = 2x² - 5 bo‘lsa, f(-3) ning qiymatini hisoblang.",
+          "options": [
+            "-23",
+            "13",
+            "7",
+            "31"
+          ],
+          "correctIndex": 1,
+          "explanation": "f(-3) = 2·(-3)² - 5 = 2·9 - 5 = 18 - 5 = 13.",
+          "id": "q-m-2026-12-1-3-fct2"
+        },
+        {
+          "question": "y = -2x + 5 funksiya grafigiga parallel bo‘lgan to‘g‘ri chiziq tenglamasini ko‘rsating.",
+          "options": [
+            "y = 2x + 5",
+            "y = 0.5x - 1",
+            "y = 5x - 2",
+            "y = -2x - 9"
+          ],
+          "correctIndex": 3,
+          "explanation": "Parallel chiziqlarning burchak koeffitsiyentlari teng bo‘ladi: k = -2.",
+          "id": "q-m-2026-12-1-4-fct2"
+        },
+        {
+          "question": "x² - 16 > 0 tengsizlikning yechimlari to‘plami qaysi?",
+          "options": [
+            "(-4; 4)",
+            "(-∞; -4) ∪ (4; +∞)",
+            "(4; +∞)",
+            "[-4; 4]"
+          ],
+          "correctIndex": 1,
+          "explanation": "(x - 4)(x + 4) > 0 tengsizlik x < -4 yoki x > 4 oraliqlarda bajariladi.",
+          "id": "q-m-2026-12-1-5-fct2"
+        }
+      ]
+    },
+    {
+      "id": "tst-m-2026-12-2-fct2",
+      "title": "2026-yil Dekabr: Ish, quvvat va mexanik energiya",
+      "subject": "Fizika",
+      "classroomId": "all",
+      "difficulty": "orta",
+      "durationMinutes": 12,
+      "createdBy": "Smart School Oylik Tizim",
+      "createdAt": "2026-12-01",
+      "monthKey": "2026-12",
+      "isAutoMonthly": true,
+      "questions": [
+        {
+          "question": "Massasi 2 kg bo‘lgan jism 4 m/s tezlik bilan harakatlanmoqda. Uning kinetik energiyasi qancha?",
+          "options": [
+            "8 J",
+            "16 J",
+            "32 J",
+            "4 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "E_k = m · v² / 2 = 2 · 4² / 2 = 16 J.",
+          "id": "q-m-2026-12-2-1-fct2"
+        },
+        {
+          "question": "Mexanik quvvatning SI tizimidagi birligi qaysi?",
+          "options": [
+            "Nyuton",
+            "Joul",
+            "Paskal",
+            "Vatt"
+          ],
+          "correctIndex": 3,
+          "explanation": "Quvvat birligi Vatt (1 W = 1 J/s) hisoblanadi.",
+          "id": "q-m-2026-12-2-2-fct2"
+        },
+        {
+          "question": "20 N kuch ta’sirida jism 5 m masofaga ko‘chsa, bajarilgan ish qanchaga teng?",
+          "options": [
+            "100 J",
+            "4 J",
+            "25 J",
+            "15 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "A = F · s = 20 N · 5 m = 100 J.",
+          "id": "q-m-2026-12-2-3-fct2"
+        },
+        {
+          "question": "Jism 10 sekundda 500 J ish bajarsa, uning quvvati qancha?",
+          "options": [
+            "5000 W",
+            "5 W",
+            "50 W",
+            "100 W"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = A / t = 500 J / 10 s = 50 W.",
+          "id": "q-m-2026-12-2-4-fct2"
+        },
+        {
+          "question": "Potensial energiya qaysi formula orqali topiladi?",
+          "options": [
+            "E_p = m · v² / 2",
+            "E_p = m · g · h",
+            "E_p = F · t",
+            "E_p = m · a"
+          ],
+          "correctIndex": 1,
+          "explanation": "Yer sirtidan h balandlikdagi jismning potensial energiyasi E_p = mgh ga teng.",
+          "id": "q-m-2026-12-2-5-fct2"
+        }
+      ]
+    },
+    {
+      "id": "tst-m-2026-12-3-fct2",
+      "title": "2026-yil Dekabr: Present Perfect & Modal Verbs",
+      "subject": "Ingliz tili",
+      "classroomId": "all",
+      "difficulty": "boshlangich",
+      "durationMinutes": 10,
+      "createdBy": "Smart School Oylik Tizim",
+      "createdAt": "2026-12-01",
+      "monthKey": "2026-12",
+      "isAutoMonthly": true,
+      "questions": [
+        {
+          "question": "Choose the right form: \"She ___ already finished her project.\"",
+          "options": [
+            "have",
+            "was",
+            "has",
+            "did"
+          ],
+          "correctIndex": 2,
+          "explanation": "Uchinchi shaxs birlikda (\"She\") Present Perfect uchun \"has\" + V3 ishlatiladi.",
+          "id": "q-m-2026-12-3-1-fct2"
+        },
+        {
+          "question": "Which modal verb expresses strong obligation?",
+          "options": [
+            "must",
+            "might",
+            "could",
+            "may"
+          ],
+          "correctIndex": 0,
+          "explanation": "\"Must\" qat’iy majburiyat va zaruratni bildiradi.",
+          "id": "q-m-2026-12-3-2-fct2"
+        },
+        {
+          "question": "Complete the sentence: \"We have lived in Tashkent ___ 2018.\"",
+          "options": [
+            "for",
+            "during",
+            "from",
+            "since"
+          ],
+          "correctIndex": 3,
+          "explanation": "Aniq boshlanish nuqtasi (2018) oldidan \"since\" ishlatiladi.",
+          "id": "q-m-2026-12-3-3-fct2"
+        },
+        {
+          "question": "Select the correct comparative form: \"This task is ___ than the previous one.\"",
+          "options": [
+            "more easy",
+            "easier",
+            "easiest",
+            "most easy"
+          ],
+          "correctIndex": 1,
+          "explanation": "\"Easy\" sifatining qiyosiy darajasi \"easier\" shaklida yasaladi.",
+          "id": "q-m-2026-12-3-4-fct2"
+        },
+        {
+          "question": "Find the antonym of the word \"ancient\":",
+          "options": [
+            "historic",
+            "old",
+            "modern",
+            "traditional"
+          ],
+          "correctIndex": 2,
+          "explanation": "\"Ancient\" (qadimiy) so‘zining ziddi — \"modern\" (zamonaviy).",
+          "id": "q-m-2026-12-3-5-fct2"
+        }
+      ]
+    },
+    {
+      "id": "tst-m-2026-12-4-fct2",
+      "title": "2026-yil Dekabr: Veb-texnologiyalar va ma’lumotlar bazasi",
+      "subject": "Informatika",
+      "classroomId": "all",
+      "difficulty": "yuqori",
+      "durationMinutes": 15,
+      "createdBy": "Smart School Oylik Tizim",
+      "createdAt": "2026-12-01",
+      "monthKey": "2026-12",
+      "isAutoMonthly": true,
+      "questions": [
+        {
+          "question": "SQL tilida jadvaldan ma’lumotlarni tanlab olish buyrug‘i qaysi?",
+          "options": [
+            "SELECT",
+            "UPDATE",
+            "INSERT",
+            "REMOVE"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ma’lumotlarni o‘qish va filtrlash uchun `SELECT` operatori qo‘llaniladi.",
+          "id": "q-m-2026-12-4-1-fct2"
+        },
+        {
+          "question": "HTTP protokolida muvaffaqiyatli javob kodi qaysi?",
+          "options": [
+            "404",
+            "500",
+            "200",
+            "302"
+          ],
+          "correctIndex": 2,
+          "explanation": "200 OK status kodi so‘rov muvaffaqiyatli bajarilganini bildiradi.",
+          "id": "q-m-2026-12-4-2-fct2"
+        },
+        {
+          "question": "HTML hujjatda eng katta sarlavha tegi qaysi?",
+          "options": [
+            "<h6>",
+            "<head>",
+            "<title>",
+            "<h1>"
+          ],
+          "correctIndex": 3,
+          "explanation": "`<h1>` tegi sahifadagi asosiy va eng yirik sarlavhani belgilaydi.",
+          "id": "q-m-2026-12-4-3-fct2"
+        },
+        {
+          "question": "1 Kilobayt (KB) necha baytga teng?",
+          "options": [
+            "1000 bayt",
+            "1024 bayt",
+            "512 bayt",
+            "2048 bayt"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ikkilik sanoq o‘lchovida 1 KB = 2¹⁰ = 1024 bayt.",
+          "id": "q-m-2026-12-4-4-fct2"
+        },
+        {
+          "question": "Qaysi ma’lumotlar tuzilmasi LIFO (oxirgi kirgan — birinchi chiqadi) tamoyilida ishlaydi?",
+          "options": [
+            "Queue (Navbat)",
+            "Hash Table",
+            "Stack (Stek)",
+            "Linked List"
+          ],
+          "correctIndex": 2,
+          "explanation": "Stack (stek) tuzilmasida oxirgi qo‘shilgan element birinchi olinadi (LIFO).",
+          "id": "q-m-2026-12-4-5-fct2"
+        }
+      ]
+    },
+    {
+      "id": "tst-m-2026-12-5-fct2",
+      "title": "2026-yil Dekabr: So‘z turkumlari va kelishiklar",
+      "subject": "Ona tili",
+      "classroomId": "all",
+      "difficulty": "boshlangich",
+      "durationMinutes": 10,
+      "createdBy": "Smart School Oylik Tizim",
+      "createdAt": "2026-12-01",
+      "monthKey": "2026-12",
+      "isAutoMonthly": true,
+      "questions": [
+        {
+          "question": "O‘zbek tilida nechta kelishik mavjud?",
+          "options": [
+            "5 ta",
+            "6 ta",
+            "7 ta",
+            "4 ta"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bosh, qaratqich, tushum, jo‘nalish, o‘rin-payt va chiqish — jami 6 ta kelishik bor.",
+          "id": "q-m-2026-12-5-1-fct2"
+        },
+        {
+          "question": "Qaratqich kelishigi qo‘shimchasini ko‘rsating.",
+          "options": [
+            "-ni",
+            "-ga",
+            "-dan",
+            "-ning"
+          ],
+          "correctIndex": 3,
+          "explanation": "Qaratqich kelishigi \"-ning\" qo‘shimchasi bilan yasaladi (kimning? nimaning?).",
+          "id": "q-m-2026-12-5-2-fct2"
+        },
+        {
+          "question": "Harakat va holatni bildiruvchi mustaqil so‘z turkumi qaysi?",
+          "options": [
+            "Fe’l",
+            "Ot",
+            "Sifat",
+            "Ravish"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fe’l shaxs yoki narsaning harakati va holatini bildiradi.",
+          "id": "q-m-2026-12-5-3-fct2"
+        },
+        {
+          "question": "Qaysi qatorda yasama sifat berilgan?",
+          "options": [
+            "yashil",
+            "baland",
+            "bilimli",
+            "yaxshi"
+          ],
+          "correctIndex": 2,
+          "explanation": "\"Bilim\" otiga \"-li\" yasovchi qo‘shimchasi qo‘shilib \"bilimli\" yasama sifati hosil bo‘lgan.",
+          "id": "q-m-2026-12-5-4-fct2"
+        },
+        {
+          "question": "Omonim (shakldosh) so‘z qatnashgan variantni toping:",
+          "options": [
+            "tez — sekin",
+            "yuz (son) — yuz (a’zo)",
+            "go‘zal — chiroyli",
+            "daraxt — barg"
+          ],
+          "correctIndex": 1,
+          "explanation": "Talaffuzi va yozilishi bir xil, lekin ma’nolari har xil so‘zlar omonimlar deyiladi.",
+          "id": "q-m-2026-12-5-5-fct2"
+        }
+      ]
+    },
+    {
+      "id": "tst-m-2026-12-6-fct2",
+      "title": "2026-yil Dekabr: Oksidlanish-qaytarilish va eritmalar",
+      "subject": "Kimyo",
+      "classroomId": "all",
+      "difficulty": "yuqori",
+      "durationMinutes": 15,
+      "createdBy": "Smart School Oylik Tizim",
+      "createdAt": "2026-12-01",
+      "monthKey": "2026-12",
+      "isAutoMonthly": true,
+      "questions": [
+        {
+          "question": "H₂SO₄ birikmasida oltingugurtning (S) oksidlanish darajasi nechaga teng?",
+          "options": [
+            "+4",
+            "-2",
+            "+6",
+            "+2"
+          ],
+          "correctIndex": 2,
+          "explanation": "2·(+1) + x + 4·(-2) = 0 => x = +6.",
+          "id": "q-m-2026-12-6-1-fct2"
+        },
+        {
+          "question": "Neytral muhitda eritmaning pH ko‘rsatkichi nechaga teng bo‘ladi?",
+          "options": [
+            "0",
+            "7",
+            "14",
+            "1"
+          ],
+          "correctIndex": 1,
+          "explanation": "Toza suv va neytral eritmalar uchun pH = 7.",
+          "id": "q-m-2026-12-6-2-fct2"
+        },
+        {
+          "question": "100 g eritmada 20 g tuz eritilgan bo‘lsa, tuzning massa ulushi necha foiz?",
+          "options": [
+            "25%",
+            "10%",
+            "80%",
+            "20%"
+          ],
+          "correctIndex": 3,
+          "explanation": "ω = (20 / 100) · 100% = 20%.",
+          "id": "q-m-2026-12-6-3-fct2"
+        },
+        {
+          "question": "Oksidlanish jarayonida atom elektronlarni...",
+          "options": [
+            "yo‘qotadi (beradi)",
+            "qabul qiladi",
+            "o‘zgartirmaydi",
+            "bo‘ladi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oksidlanish — elektron berish jarayoni, qaytarilish esa elektron biriktirishdir.",
+          "id": "q-m-2026-12-6-4-fct2"
+        },
+        {
+          "question": "Temirning (Fe) kimyoviy belgisi lotincha qaysi so‘zdan olingan?",
+          "options": [
+            "Ferrum",
+            "Aurum",
+            "Argentum",
+            "Cuprum"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fe belgisi lotincha \"Ferrum\" so‘zidan kelib chiqqan.",
+          "id": "q-m-2026-12-6-5-fct2"
+        }
+      ]
+    }
+  ],
+  "testAttempts": [
+    {
+      "id": "att-tst-1",
+      "testId": "tst-m-2026-12-1-fct2",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "answers": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "score": 4,
+      "total": 5,
+      "percent": 100,
+      "submittedAt": "2026-12-15T10:00:00.000Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "chat-1",
+      "classroomId": "cls-8a",
+      "channelId": "cls-8a:general",
+      "senderStudentId": "stu-1",
+      "senderName": "Azizbek Qodirov",
+      "senderCode": "SS-0801",
+      "text": "Assalomu alaykum sinfdoshlar! Bugungi matematika uy vazifasidagi 126-misolni kim ishladi?",
+      "createdAt": "2026-12-15T10:30:00.000Z"
+    },
+    {
+      "id": "chat-2",
+      "classroomId": "cls-8a",
+      "channelId": "cls-8a:general",
+      "senderStudentId": "stu-2",
+      "senderName": "Madina Sobirova",
+      "senderCode": "SS-0802",
+      "text": "Va alaykum assalom! Diskriminant formulasidan foydalansangiz oson chiqadi.",
+      "replyToId": "chat-1",
+      "replyToPreview": {
+        "senderName": "Azizbek Qodirov",
+        "text": "Assalomu alaykum sinfdoshlar! Bugungi matematika uy vazifasidagi 126-misolni kim ishladi?"
+      },
+      "createdAt": "2026-12-15T10:32:00.000Z"
+    },
+    {
+      "id": "chat-3",
+      "classroomId": "cls-9b",
+      "channelId": "cls-9b:general",
+      "senderStudentId": "stu-5",
+      "senderName": "Kamron Yusupov",
+      "senderCode": "SS-0901",
+      "text": "9-B sinf uchun fizika laboratoriya daftari ertaga tekshiriladi.",
+      "createdAt": "2026-12-15T10:45:00.000Z"
+    }
+  ],
+  "libraryBooks": [
+    {
+      "id": "book-shum-bola",
+      "title": "Shum bola",
+      "author": "G‘afur G‘ulom",
+      "subject": "Badiiy adabiyot",
+      "gradeLevel": "5–9-sinflar",
+      "description": "G‘afur G‘ulomning mashhur «Shum bola» qissasi asosida tayyorlangan to‘liq badiiy mutolaa nashri. Qoravoy va do‘sti Omonning Toshkent bozorlaridagi quvnoq sarguzashtlari, Sariboy qo‘rg‘onidagi «Inna-minna» voqealari, topqirlik va hayot sinovlari haqida jonli hikoya.",
+      "originalFileName": "Shum_bola_Gafur_Gulom.pdf",
+      "storedFileName": "shum-bola-gafur-gulom.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 61810,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 24
+    },
+    {
+      "id": "book-otkan-kunlar",
+      "title": "O‘tkan kunlar",
+      "author": "Abdulla Qodiriy",
+      "subject": "Badiiy adabiyot",
+      "gradeLevel": "8–11-sinflar",
+      "description": "Abdulla Qodiriyning «O‘tkan kunlar» romani — sevgi, sadoqat, halollik va yurt taqdiri haqida o‘lmas asar. Otabek va Kumush muhabbati, Marg‘ilon va Toshkent hayoti, Yusufbek hojining donishmandligi hamda hasad va fisq-fasodga qarshi kurash tasvirlangan.",
+      "originalFileName": "Otkan_kunlar_Abdulla_Qodiriy.pdf",
+      "storedFileName": "otkan-kunlar-abdulla-qodiriy.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 61366,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 19
+    },
+    {
+      "id": "book-dunyoning-ishlari",
+      "title": "Dunyoning ishlari",
+      "author": "O‘tkir Hoshimov",
+      "subject": "Badiiy adabiyot",
+      "gradeLevel": "Barcha sinflar",
+      "description": "O‘zbekiston xalq yozuvchisi O‘tkir Hoshimovning «Dunyoning ishlari» qissasidan ilhomlangan ta’sirchan hikoyalar to‘plami. «Oq, oydin kechalar», «Gilam paypoq», «Tush», «Iltijo» kabi novellalarda ona qalbining cheksiz mehri va hayot falsafasi aks etgan.",
+      "originalFileName": "Dunyoning_ishlari_Otkir_Hoshimov.pdf",
+      "storedFileName": "dunyoning-ishlari-otkir-hoshimov.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 56778,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 21
+    },
+    {
+      "id": "book-sariq-devni-minib",
+      "title": "Sariq devni minib",
+      "author": "Xudoyberdi To‘xtaboyev",
+      "subject": "Badiiy adabiyot",
+      "gradeLevel": "5–9-sinflar",
+      "description": "Bolalar adabiyotining eng quvnoq va mashhur sarguzasht romani. Mehnatdan qochib, oson yo‘l bilan hamma narsaga erishmoqchi bo‘lgan Hoshimjonning sehrli qalpoqcha yordamida boshidan kechirgan kulgili voqealari va oxir-oqibat bilimning qadrini anglashi hikoya qilinadi.",
+      "originalFileName": "Sariq_devni_minib_Xudoyberdi_Toxtaboyev.pdf",
+      "storedFileName": "sariq-devni-minib-toxtaboyev.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 60138,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 15
+    },
+    {
+      "id": "book-kichkina-shahzoda",
+      "title": "Kichkina shahzoda",
+      "author": "Antuan de Sent-Ekzyuperi",
+      "subject": "Badiiy adabiyot",
+      "gradeLevel": "Barcha sinflar",
+      "description": "Fransuz adibi Antuan de Sent-Ekzyuperining butun dunyo sevib o‘qiydigan falsafiy ertak-qissasining o‘zbekcha badiiy talqini. B-612 sayyorasi, Atirgul, sayyoralararo sayohat, Tulki bilan suhbat va insoniy qadriyatlar haqidagi o‘lmas hikmatlar.",
+      "originalFileName": "Kichkina_shahzoda_Sent_Ekzyuperi.pdf",
+      "storedFileName": "kichkina-shahzoda-sent-ekzyuperi.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 60377,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 28
+    },
+    {
+      "id": "book-robinzon-kruzo",
+      "title": "Robinzon Kruzoning sarguzashtlari",
+      "author": "Daniyel Defo",
+      "subject": "Badiiy adabiyot",
+      "gradeLevel": "5–9-sinflar",
+      "description": "Ingliz yozuvchisi Daniyel Defoning jahon adabiyotida sarguzasht janrini boshlab bergan mashhur romani asosida o‘zbekcha to‘liq mutolaa kitobi. Kema halokati, kimsasiz oroldagi 28 yillik hayot, qo‘l mehnati bilan yaratilgan xo‘jalik va Juma bilan do‘stlik haqida.",
+      "originalFileName": "Robinzon_Kruzoning_sarguzashtlari_Daniyel_Defo.pdf",
+      "storedFileName": "robinzon-kruzo-sarguzashtlari.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 60297,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 17
+    },
+    {
+      "id": "book-algebra-8",
+      "title": "Algebra 8-sinf: To‘liq nazariya va masalalar to‘plami",
+      "author": "Olimjon Karimov",
+      "subject": "Matematika",
+      "gradeLevel": "8-sinf",
+      "description": "8-sinf algebra kursining barcha asosiy boblarini qamrab oluvchi to‘liq o‘quv qo‘llanma. Har bir mavzu bo‘yicha ta’riflar, asosiy formulalar, bosqichma-bosqich yechilgan namuna masalalar, BSB va CHSBga tayyorgarlik mashqlari hamda javoblar kaliti keltirilgan.",
+      "originalFileName": "Algebra_8-sinf_Toliq_Qollanma.pdf",
+      "storedFileName": "algebra-8-sinf-toliq-qollanma.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 71503,
+      "uploadedByUserId": "usr-tch-1",
+      "uploadedByName": "Olimjon Karimov",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 22
+    },
+    {
+      "id": "book-geometry-8-9",
+      "title": "Geometriya 8–9-sinf: To‘rtburchaklar, Pifagor va Aylana",
+      "author": "Olimjon Karimov",
+      "subject": "Matematika",
+      "gradeLevel": "8–9-sinflar",
+      "description": "8 va 9-sinf geometriya kurslarini birlashtiruvchi mukammal qo‘llanma. Ko‘pburchaklar, Fales va Pifagor teoremalari, uchburchaklar o‘xshashligi, to‘g‘ri burchakli uchburchak trigonometriyasi, shakllar yuzasi hamda aylana mavzulari to‘liq yoritilgan.",
+      "originalFileName": "Geometriya_8-9-sinf_Toliq_Darslik.pdf",
+      "storedFileName": "geometriya-8-9-sinf-darslik.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 65421,
+      "uploadedByUserId": "usr-tch-1",
+      "uploadedByName": "Olimjon Karimov",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 31
+    },
+    {
+      "id": "book-physics-8",
+      "title": "Fizika 8-sinf: Issiqlik hodisalari va Elektr toki",
+      "author": "Malika Raximova",
+      "subject": "Fizika",
+      "gradeLevel": "8-sinf",
+      "description": "8-sinf fizika fanining to‘liq nazariy va amaliy qo‘llanmasi. Issiqlik miqdori, agregat o‘zgarishlar, elektr maydon, Om va Joul-Lens qonunlari, elektr zanjirlarini hisoblash hamda magnit hodisalari laboratoriya misollari bilan tushuntirilgan.",
+      "originalFileName": "Fizika_8-sinf_Issiqlik_va_Elektr.pdf",
+      "storedFileName": "fizika-8-sinf-toliq-darslik.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 67519,
+      "uploadedByUserId": "usr-tch-2",
+      "uploadedByName": "Malika Raximova",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 16
+    },
+    {
+      "id": "book-physics-9",
+      "title": "Fizika 9-sinf: Mexanika, To‘lqinlar, Optika va Atom",
+      "author": "Malika Raximova",
+      "subject": "Fizika",
+      "gradeLevel": "9-sinf",
+      "description": "9-sinf fizikasining barcha bo‘limlarini o‘z ichiga olgan akademik qo‘llanma. Grafik tahlillar, Nyuton qonunlari, impuls va energiyaning saqlanish qonunlari, linzalar formulasi hamda yadro reaksiyalari misollar bilan berilgan.",
+      "originalFileName": "Fizika_9-sinf_Mexanika_Optika_Atom.pdf",
+      "storedFileName": "fizika-9-sinf-mexanika-va-optika.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 65807,
+      "uploadedByUserId": "usr-tch-2",
+      "uploadedByName": "Malika Raximova",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 26
+    },
+    {
+      "id": "book-english-8-9",
+      "title": "English Grammar & Reading (8–9-sinflar uchun to‘liq qo‘llanma)",
+      "author": "Dilnoza Tursunova",
+      "subject": "Ingliz tili",
+      "gradeLevel": "8–9-sinflar",
+      "description": "8–9-sinf o‘quvchilari uchun ingliz tili grammatikasi va o‘qib tushunish (Reading Comprehension) ko‘nikmalarini rivojlantiruvchi to‘liq darslik. Har bir qoida o‘zbekcha izohlar, qiyosiy jadvallar, matnlar va javoblar bilan berilgan.",
+      "originalFileName": "English_Grammar_Reading_8-9_Complete.pdf",
+      "storedFileName": "ingliz-tili-8-9-sinf-toliq-qollanma.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 69433,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 12
+    },
+    {
+      "id": "book-ona-tili-8-9",
+      "title": "Ona tili 8–9-sinf: Sintaksis, Gap bo‘laklari va Punktuatsiya",
+      "author": "Gulnora Sadullayeva",
+      "subject": "Ona tili va adabiyot",
+      "gradeLevel": "8–9-sinflar",
+      "description": "8–9-sinflar uchun ona tili sintaksisi va punktuatsiya bo‘yicha tizimli o‘quv qo‘llanma. So‘z birikmalarining bog‘lanish usullari, bosh va ikkinchi darajali bo‘laklar, ergashgan va bog‘langan qo‘shma gaplar hamda tinish belgilari qoidalari misollar bilan yoritilgan.",
+      "originalFileName": "Ona_tili_8-9-sinf_Sintaksis_va_Punktuatsiya.pdf",
+      "storedFileName": "ona-tili-8-9-sintaksis-qollanma.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 54159,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 12
+    },
+    {
+      "id": "book-adabiyot-8-9",
+      "title": "O‘zbek adabiyoti xrestomatiyasi (8–9-sinflar)",
+      "author": "Gulnora Sadullayeva",
+      "subject": "Ona tili va adabiyot",
+      "gradeLevel": "8–9-sinflar",
+      "description": "O‘zbek adabiyotining eng sara namunalarini jamlagan to‘liq xrestomatiya va tahlil qo‘llanmasi. «Alpomish» dostoni, Alisher Navoiy g‘azallari va «Farhod va Shirin», Bobur ruboiylari, Abdulla Qodiriy, Cho‘lpon va Oybek asarlaridan parchalar hamda adabiy nazariya keltirilgan.",
+      "originalFileName": "Ozbek_Adabiyoti_Xrestomatiya_8-9-sinf.pdf",
+      "storedFileName": "ozbek-adabiyoti-xrestomatiya-8-9.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 56277,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 12
+    },
+    {
+      "id": "book-informatika-8-9",
+      "title": "Informatika va Python dasturlash (8–9-sinflar)",
+      "author": "Olimjon Karimov",
+      "subject": "Informatika",
+      "gradeLevel": "8–9-sinflar",
+      "description": "8–9-sinflar uchun informatika va dasturlash asoslari bo‘yicha to‘liq amaliy qo‘llanma. Ikkilik sanoq sistemasi, Bul algebrasi, Python dasturlash tilida shart va sikl operatorlari, ro‘yxatlar, funksiyalar hamda zamonaviy web sahifa yaratish misollar bilan yoritilgan.",
+      "originalFileName": "Informatika_Python_va_Web_8-9-sinf.pdf",
+      "storedFileName": "informatika-python-dasturlash-8-9.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 68067,
+      "uploadedByUserId": "usr-tch-1",
+      "uploadedByName": "Olimjon Karimov",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 12
+    },
+    {
+      "id": "book-tarix-8-9",
+      "title": "O‘zbekiston va Jahon tarixi (8–9-sinflar uchun to‘liq konspekt)",
+      "author": "Gulnora Sadullayeva",
+      "subject": "Tarix",
+      "gradeLevel": "8–9-sinflar",
+      "description": "8–9-sinf O‘zbekiston tarixi va Jahon tarixining eng muhim davrlarini qamrab olgan tizimli konspekt. Xronologik sanalar, tarixiy shaxslar, davlat tuzilmalari, madaniy yuksalish hamda nazorat savollari javoblari bilan berilgan.",
+      "originalFileName": "Tarix_8-9-sinf_Ozbekiston_va_Jahon_Tarixi.pdf",
+      "storedFileName": "tarix-8-9-sinf-toliq-konspekt.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 53639,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 12
+    },
+    {
+      "id": "book-bsb-chsb-guide",
+      "title": "BSB va CHSBga tayyorgarlik: Samarali o‘qish metodikasi",
+      "author": "Nilufar Maxmudova",
+      "subject": "Umumiy",
+      "gradeLevel": "Barcha sinflar",
+      "description": "Maktab o‘quvchilari, ustozlar va ota-onalar uchun mo‘ljallangan metodik qo‘llanma. BSB (50 ball), CHSB (40 ball) va kundalik FB (10 ball) baholash tizimi, Feynman va Pomodoro usullari hamda imtihon oldi psixologik tayyorgarlik tavsiyalari jamlangan.",
+      "originalFileName": "BSB_va_CHSB_Tayyorgarlik_Qollanmasi.pdf",
+      "storedFileName": "bsb-chsb-tayyorgarlik-va-metodika.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 57856,
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-01T08:30:00.000Z",
+      "downloadCount": 12
+    }
+  ],
+  "videoLessons": [
+    {
+      "id": "vid-math-quadratic",
+      "title": "Kvadrat tenglamalar va Diskriminant usuli",
+      "subject": "Matematika",
+      "gradeLevel": "8-sinf",
+      "description": "To‘liq dars: ax² + bx + c = 0 ko‘rinishidagi to‘liq va chala kvadrat tenglamalarni diskriminant, Viyet teoremasi va koeffitsiyentlar xossasi (a+b+c=0) orqali xatosiz yechish, keng tarqalgan ishora xatolarini oldini olish.",
+      "keyTakeaways": [
+        "Umumiy ko‘rinish: ax² + bx + c = 0 (bu yerda a ≠ 0 shart; a=1 bo‘lsa keltirilgan deyiladi).",
+        "Diskriminant formulasi: D = b² - 4ac. D > 0 da 2 ta ildiz, D = 0 da 1 ta ildiz, D < 0 da haqiqiy ildiz yo‘q.",
+        "Chala kvadrat tenglamalar (b = 0 yoki c = 0) diskriminantsiz, ildiz chiqarish yoki x ni qavsdan tashqariga chiqarish bilan yechiladi.",
+        "Viyet teoremasi (x² + px + q = 0): x₁ + x₂ = -p va x₁ · x₂ = q.",
+        "Tezkor qoida: agar a + b + c = 0 bo‘lsa x₁ = 1, x₂ = c/a; agar a - b + c = 0 bo‘lsa x₁ = -1, x₂ = -c/a."
+      ],
+      "practicePrompt": "1) 3x² - 11x + 6 = 0 tenglamani diskriminant usuli bilan yeching. 2) 5x² - 7x + 2 = 0 tenglamani a+b+c=0 tezkor qoidasi bilan tekshiring.",
+      "chapters": [
+        {
+          "timeSeconds": 0,
+          "label": "Kvadrat tenglama ta’rifi va turlari",
+          "explanation": "Kvadrat tenglama ta’rifi va koeffitsiyentlar. ax² + bx + c = 0 ko‘rinishidagi tenglama kvadrat tenglama deyiladi (bunda a ≠ 0). a — bosh koeffitsiyent, b — ikkinchi koeffitsiyent, c — ozod had deb ataladi.",
+          "highlights": [
+            "TO‘LIQ VA CHALA TENGLAMALAR:",
+            "To‘liq: 2x² - 5x + 3 = 0     (a = 2,  b = -5,  c = 3)",
+            "Chala:  x² - 16 = 0         (b = 0  ⇒  x = ±4)",
+            "Chala:  3x² - 12x = 0       (c = 0  ⇒  3x(x - 4) = 0  ⇒  x₁ = 0, x₂ = 4)"
+          ]
+        },
+        {
+          "timeSeconds": 10,
+          "label": "Diskriminant formulasi va 3 holat",
+          "explanation": "Diskriminant va ildizlar soni. Tenglamaning nechta haqiqiy ildizi borligini D = b² - 4ac qiymati hal qiladi:",
+          "highlights": [
+            "3 TA ASOSIY HOLAT:",
+            "1) D > 0  ⇒  2 ta har xil ildiz:  x₁,₂ = (-b ± √D) / (2a)",
+            "2) D = 0  ⇒  1 ta ildiz (takroriy): x = -b / (2a)",
+            "3) D < 0  ⇒  Haqiqiy ildizlar mavjud emas (yechim bo‘sh to‘plam ∅)"
+          ]
+        },
+        {
+          "timeSeconds": 20,
+          "label": "1-misol: To‘liq kvadrat tenglama",
+          "explanation": "1-namuna: 2x² - 7x + 3 = 0 tenglamani yechamiz. Avval koeffitsiyentlarni ishoralari bilan ajratib olamiz: a = 2, b = -7, c = 3.",
+          "highlights": [
+            "YECHIM BOSQICHLARI:",
+            "1-qadam: D = (-7)² - 4 · 2 · 3 = 49 - 24 = 25   (√D = 5)",
+            "2-qadam: x₁ = (7 - 5) / (2 · 2) = 2 / 4 = 0.5",
+            "3-qadam: x₂ = (7 + 5) / (2 · 2) = 12 / 4 = 3   ⇒   Javob: {0.5; 3}"
+          ]
+        },
+        {
+          "timeSeconds": 30,
+          "label": "2-misol: Chala tenglamalar va D=0",
+          "explanation": "2-namuna: D = 0 va D < 0 holatlari. Agar D = 0 chiqsa, tenglama to‘liq kvadratga yig‘iladi; D < 0 da esa parabolaning uchi OX o‘qini kesmaydi.",
+          "highlights": [
+            "SOLISHTIRMA MISOLLAR:",
+            "x² - 6x + 9 = 0   ⇒   D = 36 - 36 = 0   ⇒   (x - 3)² = 0   ⇒   x = 3",
+            "x² + 2x + 5 = 0   ⇒   D = 4 - 20 = -16 < 0   ⇒   Haqiqiy ildiz yo‘q"
+          ]
+        },
+        {
+          "timeSeconds": 40,
+          "label": "Viyet teoremasi va koeffitsiyent qoidasi",
+          "explanation": "Viyet teoremasi va koeffitsiyentlar xossasi. Keltirilgan x² + px + q = 0 tenglamada hamda a+b+c=0 holatida diskriminantsiz javob topish mumkin:",
+          "highlights": [
+            "OLTIN QOIDALAR:",
+            "Viyet: x₁ + x₂ = -p,   x₁ · x₂ = q   (Misol: x² - 5x + 6 = 0 ⇒ 2 va 3)",
+            "Agar a + b + c = 0  ⇒  x₁ = 1,   x₂ = c / a   (5x² - 7x + 2 = 0 ⇒ 1 va 0.4)",
+            "Agar a - b + c = 0  ⇒  x₁ = -1,  x₂ = -c / a"
+          ]
+        },
+        {
+          "timeSeconds": 50,
+          "label": "Xatolar tahlili va uyga topshiriq",
+          "explanation": "Ko‘p uchraydigan xatolar va mustaqil ish. Nazorat ishida eng ko‘p uchraydigan 2 ta xatodan ehtiyot bo‘ling:",
+          "highlights": [
+            "ESLATMA VA VAZIFA:",
+            "✗ Xato: b = -7 bo‘lganda (-7)² ni -49 deb olish.  ✓ To‘g‘ri: (-7)² = +49!",
+            "✗ Xato: -b o‘rniga b ni olish va maxrajda 2 ni unutib a ga bo‘lish (2a kerak!).",
+            "Uyga vazifa: 3x² - 11x + 6 = 0 va 5x² - 7x + 2 = 0 tenglamalarni yeching."
+          ]
+        }
+      ],
+      "sourceType": "upload",
+      "storedFileName": "kvadrat-tenglamalar-diskriminant.mp4",
+      "originalFileName": "Kvadrat_tenglamalar_va_Diskriminant_8-sinf.mp4",
+      "mimeType": "video/mp4",
+      "fileSize": 1852361,
+      "durationSeconds": 60,
+      "teacherName": "Olimjon Karimov",
+      "uploadedByUserId": "usr-tch-1",
+      "uploadedByName": "Olimjon Karimov",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "viewCount": 49
+    },
+    {
+      "id": "vid-phys-ohm",
+      "title": "Om qonuni va elektr zanjirlarini hisoblash",
+      "subject": "Fizika",
+      "gradeLevel": "8-sinf",
+      "description": "To‘liq dars: Elektr tok kuchi (I), kuchlanish (U), qarshilik (R) va solishtirma qarshilik (ρ), zanjirning bir qismi uchun Om qonuni, rezistorlarni ketma-ket, parallel va aralash ulashda hisob-kitoblar.",
+      "keyTakeaways": [
+        "Tok kuchi I = q / t [Amper]; kuchlanish U = A / q [Volt]; qarshilik R = ρ · l / S [Om].",
+        "Zanjirning bir qismi uchun Om qonuni: I = U / R (yoki U = I · R, R = U / I).",
+        "Ketma-ket ulash: I = I₁ = I₂, kuchlanish qo‘shiladi (U = U₁ + U₂), umumiy qarshilik R = R₁ + R₂.",
+        "Parallel ulash: U = U₁ = U₂, toklar qo‘shiladi (I = I₁ + I₂), umumiy qarshilik R = (R₁·R₂)/(R₁+R₂).",
+        "Elektr quvvati P = U · I = I² · R = U² / R [Vatt], Joul-Lens qonuni: Q = I² · R · t."
+      ],
+      "practicePrompt": "1) Qarshiliklari 8 Om va 24 Om bo‘lgan ikki rezistor 12 V ga parallel ulandi: umumiy R va I ni toping. 2) Ularni ketma-ket ulasak tok kuchi qanday o‘zgaradi?",
+      "chapters": [
+        {
+          "timeSeconds": 0,
+          "label": "Asosiy kattaliklar va birliklar",
+          "explanation": "Elektr toki va asosiy fizik kattaliklar. Elektr zaryadlarining elektr maydon ta’siridagi tartibli (yo‘nalgan) harakati elektr toki deyiladi. Ampermetr zanjirga ketma-ket, voltmetr esa o‘lchanayotgan qismga parallel ulanadi.",
+          "highlights": [
+            "XALQARO BIRLIKLAR TIZIMI (SI):",
+            "I = q / t   — Tok kuchi [Amper, A]        U = A / q   — Kuchlanish [Volt, V]",
+            "R = ρ · l / S — Qarshilik [Om, Ω]         1 kΩ = 1000 Ω,   1 mA = 0.001 A"
+          ]
+        },
+        {
+          "timeSeconds": 10,
+          "label": "Om qonuni va qarshilik formulasi",
+          "explanation": "Zanjirning bir qismi uchun Om qonuni. O‘tkazgichdagi tok kuchi uning uchlaridagi kuchlanishga to‘g‘ri, o‘tkazgich qarshiligiga teskari proporsionaldir. Eslab qoling: R o‘tkazgichning o‘ziga (material, uzunlik, kesim) bog‘liq, I va U ga bog‘liq emas!",
+          "highlights": [
+            "OM QONUNI FORMULALARI:",
+            "I = U / R   ⇒  Tok kuchini topish",
+            "U = I · R   ⇒  Kuchlanish pasayishini topish",
+            "R = U / I   ⇒  Qarshilikni tajribada aniqlash"
+          ]
+        },
+        {
+          "timeSeconds": 20,
+          "label": "Ketma-ket ulash qoidalari",
+          "explanation": "Ketma-ket ulangan zanjir xossalari. Ketma-ket ulashda tok o‘tishi uchun faqat bitta yo‘l bo‘ladi, shuning uchun barcha qismlarda tok bir xil:",
+          "highlights": [
+            "ASOSIY TENGLIKLAR:",
+            "Tok kuchi:      I = I₁ = I₂ = ... = Iₙ",
+            "Kuchlanish:     U = U₁ + U₂ + ... + Uₙ",
+            "Qarshilik:      R_um = R₁ + R₂ + ... + Rₙ  (har doim eng kattasidan ham katta!)"
+          ]
+        },
+        {
+          "timeSeconds": 30,
+          "label": "Parallel ulash va teng qarshiliklar",
+          "explanation": "Parallel ulangan zanjir xossalari. Parallel ulashda barcha tarmoqlar bir xil ikki tugun orasiga ulanadi, demak kuchlanishlar teng:",
+          "highlights": [
+            "TEZKOR FORMULALAR:",
+            "Kuchlanish: U = U₁ = U₂       Tok kuchi: I = I₁ + I₂",
+            "2 ta rezistor: R_um = (R₁ · R₂) / (R₁ + R₂)  (masalan, 6 va 12 Ω ⇒ 4 Ω)",
+            "n ta teng rezistor: R_um = R / n  (masalan, 3 ta 12 Ω parallel ⇒ 4 Ω)"
+          ]
+        },
+        {
+          "timeSeconds": 40,
+          "label": "Aralash zanjir masalasi yechimi",
+          "explanation": "Namuna: R₁ = 6 Ω, R₂ = 12 Ω parallel va R₃ = 2 Ω ketma-ket. Umumiy kuchlanish U = 18 V bo‘lsa, zanjirdagi tok kuchi va kuchlanishlarni hisoblaymiz:",
+          "highlights": [
+            "QADAM-BAQADAM YECHIM:",
+            "1) Parallel qism: R₁₂ = (6 · 12) / (6 + 12) = 72 / 18 = 4 Ω",
+            "2) Umumiy qarshilik: R_um = R₁₂ + R₃ = 4 + 2 = 6 Ω",
+            "3) Umumiy tok: I = U / R_um = 18 / 6 = 3 A   ⇒   U₃ = 3·2 = 6 V,  U₁₂ = 12 V"
+          ]
+        },
+        {
+          "timeSeconds": 50,
+          "label": "Quvvat, xatolar va amaliy topshiriq",
+          "explanation": "Elektr quvvati, issiqlik va uyga topshiriq. Zanjirda ajraladigan quvvat va issiqlik miqdorini ham Om qonuni orqali topamiz:",
+          "highlights": [
+            "FORMULALAR VA TOPSHIRIQ:",
+            "Quvvat: P = U · I = I² · R = U² / R [Vt]     Issiqlik: Q = I² · R · t [J]",
+            "Xato qilmang: 1/R = 1/R₁ + 1/R₂ ni topgach, oxirida kasrni ag‘darishni unutmang!",
+            "Vazifa: 8 Ω va 24 Ω ni 12 V ga parallel va ketma-ket ulab taqqoslang."
+          ]
+        }
+      ],
+      "sourceType": "upload",
+      "storedFileName": "fizika-om-qonuni-elektr.mp4",
+      "originalFileName": "Fizika_Om_qonuni_va_Elektr_zanjirlari_8-sinf.mp4",
+      "mimeType": "video/mp4",
+      "fileSize": 1994657,
+      "durationSeconds": 60,
+      "teacherName": "Malika Raximova",
+      "uploadedByUserId": "usr-tch-2",
+      "uploadedByName": "Malika Raximova",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "viewCount": 40
+    },
+    {
+      "id": "vid-eng-tenses",
+      "title": "Present Perfect vs Past Simple: Farq va Misollar",
+      "subject": "Ingliz tili",
+      "gradeLevel": "8–9-sinflar",
+      "description": "To‘liq dars (o‘zbekcha izoh + inglizcha misollar): Past Simple va Present Perfect zamonlarining ma’no farqi, formulalari, signal so‘zlari, been/gone farqi hamda imtihon mashqlari.",
+      "keyTakeaways": [
+        "Past Simple (V₂ / did): ish-harakat o‘tgan zamonda tugallangan va vaqti ANIQ (yesterday, in 2022, ago).",
+        "Present Perfect (have/has + V₃): vaqti emas, HOZIRGI NATIJA yoki tajriba muhim (already, just, yet, ever, since, for).",
+        "have been to = borib qaytgan; have gone to = ketgan va hali qaytmagan.",
+        "since + boshlanish nuqtasi (since 2020, since Monday); for + davomiylik (for 3 years, for two hours).",
+        "So‘roq va inkorda: Past Simple — Did + S + V₁?; Present Perfect — Have/Has + S + V₃?."
+      ],
+      "practicePrompt": "Gaplarni to‘g‘ri zamon bilan yozing: 1) I ___ (finish) my project two hours ago. 2) She ___ (never / see) snow before. 3) Where is Ali? — He ___ (go) to the library.",
+      "chapters": [
+        {
+          "timeSeconds": 0,
+          "label": "Asosiy ma’no va formula farqi",
+          "explanation": "Asosiy farq: Tugallangan vaqt vs Hozirgi natija. Ikkala zamon ham o‘tgan ish-harakat haqida gapiradi, lekin diqqat markazi butunlay boshqa:",
+          "highlights": [
+            "FORMULA VA MA’NO:",
+            "Past Simple:     S + V₂ (yoki did not + V₁)  →  Qachon bo‘ldi? (Vaqti aniq va yopiq)",
+            "Present Perfect: S + have/has + V₃           →  Natijasi hozir bormi? (Vaqti muhim emas)",
+            "Misol: \"I broke my pen yesterday.\"  vs  \"I have broken my pen — I cannot write now!\""
+          ]
+        },
+        {
+          "timeSeconds": 10,
+          "label": "Signal so‘zlar (vaqt ko‘rsatkichlari)",
+          "explanation": "Qaysi vaqt so‘zlari qaysi zamonni talab qiladi?. Gapdagi vaqt ko‘rsatkichiga qarab to‘g‘ri zamonni darhol aniqlashingiz mumkin:",
+          "highlights": [
+            "TAQQOSLASH JADVALI:",
+            "Past Simple:     yesterday, last week/year, in 2019, 2 hours ago, when I was 7",
+            "Present Perfect: just (hozirgina), already (allaqachon), yet (hali, ?/-), ever, never",
+            "Diqqat: \"today / this week\" — agar kun/hafta hali tugamagan bo‘lsa Present Perfect!"
+          ]
+        },
+        {
+          "timeSeconds": 20,
+          "label": "Since vs For va Been vs Gone",
+          "explanation": "Ko‘p adashtiriladigan muhim iboralar. Testlarda eng ko‘p ball olib qo‘yadigan ikki juftlikni yodda tuting:",
+          "highlights": [
+            "MUHIM QOIDALAR:",
+            "SINCE (dan beri + aniq nuqta): since 2021, since Monday, since I met you",
+            "FOR (davomida + muddat):       for 5 years, for two weeks, for a long time",
+            "been to (borib qaytgan) vs gone to (ketgan, hozir o‘sha yerda): \"Ali has gone to school.\""
+          ]
+        },
+        {
+          "timeSeconds": 30,
+          "label": "Qiyosiy hayotiy misollar",
+          "explanation": "Suhbatda ikkala zamonni birga ishlatish. Odatda savol Present Perfect da beriladi (tajriba), tafsilot esa Past Simple da aytiladi:",
+          "highlights": [
+            "DIALOG NAMUNASI:",
+            "— Have you ever visited Bukhara? (Hozirgacha bo‘lganmisiz — tajriba)",
+            "— Yes, I have. I went there with my class last autumn. (Qachon? O‘tgan kuzda = Past Simple)",
+            "— Did you like Poi Kalon? — Yes, it was amazing!"
+          ]
+        },
+        {
+          "timeSeconds": 40,
+          "label": "Keng tarqalgan grammatik xatolar",
+          "explanation": "O‘quvchilar yo‘l qo‘yadigan 3 ta asosiy xato. Insho va test yozishda quyidagi noto‘g‘ri birikmalardan saqlaning:",
+          "highlights": [
+            "XATO VA TO‘G‘RI SHAKL:",
+            "✗ \"I have seen him yesterday.\"     ✓ \"I saw him yesterday.\" (yesterday = Past Simple)",
+            "✗ \"Did you finished your homework?\" ✓ \"Did you finish...\" (did dan keyin V₁ keladi!)",
+            "✗ \"She has went home.\"              ✓ \"She has gone home.\" (V₃ shakli = gone)"
+          ]
+        },
+        {
+          "timeSeconds": 50,
+          "label": "Imtihon mashqlari va javoblari",
+          "explanation": "Bilimingizni hoziroq tekshiring. Quyidagi 3 ta gapni mustaqil bajarib, pastdagi javoblar bilan solishtiring:",
+          "highlights": [
+            "MASHQ VA JAVOBLAR:",
+            "1) Look! Someone ___ (leave) the door open.",
+            "2) Alisher Navoi ___ (write) \"Khamsa\" in the 15th century.",
+            "3) We ___ (know) each other since 5th grade.",
+            "Javoblar: 1) has left (natija ko‘rinib turibdi)  2) wrote (XV asr)  3) have known (since)"
+          ]
+        }
+      ],
+      "sourceType": "upload",
+      "storedFileName": "ingliz-tili-present-perfect-past-simple.mp4",
+      "originalFileName": "English_Present_Perfect_vs_Past_Simple_8-9.mp4",
+      "mimeType": "video/mp4",
+      "fileSize": 2218682,
+      "durationSeconds": 60,
+      "teacherName": "Dilnoza Tursunova",
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "viewCount": 54
+    },
+    {
+      "id": "vid-inf-python",
+      "title": "Python: Sikllar (for/while) va Tub sonlar algoritmi",
+      "subject": "Informatika",
+      "gradeLevel": "8–9-sinflar",
+      "description": "To‘liq dars: Pythonda for va while sikllari, break/continue boshqaruvlari, sonning tubligini O(√n) tezlikda tekshirish va Eratosfen g‘alviri (Sieve) bilan minglab tub sonlarni bir soniyada topish.",
+      "keyTakeaways": [
+        "for sikli range(start, stop, step) yoki ro‘yxat elementlari ustida aniq marta aylanadi.",
+        "while sikli shart rost (True) bo‘lguncha ishlaydi; cheksiz sikl bo‘lmasligi uchun hisoblagich yangilanishi shart.",
+        "break siklni darhol to‘xtatadi; continue esa joriy qadamni tashlab keyingisiga o‘tadi.",
+        "n tubligini tekshirishda bo‘luvchilarni 2 dan √n gacha tekshirish O(n) dan O(√n) gacha tezlashtiradi.",
+        "Ko‘p tub son kerak bo‘lganda Eratosfen g‘alviri algoritmi eng samarali usul hisoblanadi."
+      ],
+      "practicePrompt": "1) 1 dan 1000 gacha bo‘lgan barcha tub sonlar soni va yig‘indisini topuvchi Python dastur yozing. 2) Juft sonlarni 2 dan tashqari birdaniga o‘tkazib yuborish bilan tezlashtiring.",
+      "chapters": [
+        {
+          "timeSeconds": 0,
+          "label": "for va range() ishlash prinsipi",
+          "explanation": "for sikli va range() funksiyasi. Takrorlanishlar soni oldindan ma’lum bo‘lsa for siklidan foydalanamiz. Eslab qoling: range(a, b) da a kiritiladi, b esa kiritilmaydi (b - 1 gacha boradi)!",
+          "highlights": [
+            "RANGE VARIANTLARI:",
+            "range(5)          →  0, 1, 2, 3, 4",
+            "range(1, 6)       →  1, 2, 3, 4, 5",
+            "range(2, 11, 2)   →  2, 4, 6, 8, 10  (qadam = 2)"
+          ]
+        },
+        {
+          "timeSeconds": 10,
+          "label": "while, break va continue operatorlari",
+          "explanation": "while sikli, break va continue. while sikli qachon to‘xtash sharti dinamik bo‘lganda ishlatiladi.",
+          "highlights": [
+            "OPERATORLAR FARQI:",
+            "break     →  Siklni butunlay to‘xtatib chiqib ketadi",
+            "continue  →  Joriy qadamning qolgan qismini tashlab, keyingi qadamga o‘tadi",
+            "Misol: while n > 0: raqam = n % 10; n //= 10  (son raqamlarini ajratish)"
+          ]
+        },
+        {
+          "timeSeconds": 20,
+          "label": "Nima uchun √n gacha tekshirish yetarli?",
+          "explanation": "Nima uchun 2 dan √n gacha tekshirish kifoya?. Agar n murakkab son bo‘lib n = a · b ko‘rinishida yozilsa, a va b dan kamida bittasi ≤ √n bo‘ladi. Demak, √n gacha bo‘luvchi topilmasa, undan kattasida ham juft ko‘paytuvchi bo‘lmaydi!",
+          "highlights": [
+            "TEZLIK TAQQOSLASH:",
+            "n = 1 000 000 uchun:  Oddiy usul = 999 998 qadam",
+            "                      √n usuli   =     999 qadam  (1000 baravar tez!)"
+          ]
+        },
+        {
+          "timeSeconds": 30,
+          "label": "Optimal tubmi(n) Python funksiyasi",
+          "explanation": "Optimal Python funksiyasi: tubmi(n). 1 tub son emas, 2 esa yagona juft tub son. Qolgan juft sonlarni darhol rad etish mumkin:",
+          "highlights": [
+            "PYTHON 3 KODI:",
+            "def tubmi(n: int) -> bool:",
+            "    if n < 2: return False",
+            "    if n == 2: return True",
+            "    if n % 2 == 0: return False",
+            "    i = 3",
+            "    while i * i <= n:",
+            "        if n % i == 0: return False",
+            "        i += 2",
+            "    return True"
+          ]
+        },
+        {
+          "timeSeconds": 40,
+          "label": "Eratosfen g‘alviri (tezkor usul)",
+          "explanation": "1 dan N gacha barcha tub sonlarni bir zumda topish. Har bir tub p ning karralarini (p², p²+p, ...) o‘chirib borish orqali N=100 000 ni 0.02s da topamiz:",
+          "highlights": [
+            "ERATOSFEN ALGORITMI:",
+            "tub = [True] * (N + 1);  tub[0] = tub[1] = False",
+            "for p in range(2, int(N ** 0.5) + 1):",
+            "    if tub[p]:",
+            "        for k in range(p * p, N + 1, p): tub[k] = False"
+          ]
+        },
+        {
+          "timeSeconds": 50,
+          "label": "Xatolar tahlili va amaliy topshiriq",
+          "explanation": "Keng tarqalgan xatolar va mustaqil vazifa. Olimpiada va nazorat masalalarida e’tibor beriladigan nuqtalar:",
+          "highlights": [
+            "TEKSHIRUV VA VAZIFA:",
+            "✗ Xato: 1 ni tub son deb olish (1 tub ham, murakkab ham emas!).",
+            "✗ Xato: while siklida i += 1 yozishni unutish (cheksiz sikl!).",
+            "Topshiriq: [x for x in range(1, 1001) if tubmi(x)] yig‘indisini hisoblang."
+          ]
+        }
+      ],
+      "sourceType": "upload",
+      "storedFileName": "informatika-python-sikllar-tub-son.mp4",
+      "originalFileName": "Informatika_Python_Sikllar_va_Tub_sonlar.mp4",
+      "mimeType": "video/mp4",
+      "fileSize": 1891792,
+      "durationSeconds": 60,
+      "teacherName": "Olimjon Karimov",
+      "uploadedByUserId": "usr-tch-1",
+      "uploadedByName": "Olimjon Karimov",
+      "uploadedByRole": "teacher",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "viewCount": 62
+    },
+    {
+      "id": "vid-uzb-syntax",
+      "title": "Qo‘shma gaplar va tinish belgilari qoidalari",
+      "subject": "Ona tili va adabiyot",
+      "gradeLevel": "8–9-sinflar",
+      "description": "To‘liq dars: Sodda va qo‘shma gapni farqlash, bog‘langan, ergashgan va bog‘lovchisiz qo‘shma gap turlari, ergash gapning ma’no turlari hamda vergul, tire, ikki nuqta va nuqtali vergul qoidalari.",
+      "keyTakeaways": [
+        "Sodda gapda 1 ta grammatik asos (ega+kesim), qo‘shma gapda kamida 2 ta mustaqil kesim bo‘ladi.",
+        "Bog‘langan qo‘shma gap: teng bog‘lovchilar (va, hamda, ammo, lekin, biroq, yo, goh) orqali birikadi.",
+        "Ergashgan qo‘shma gap: bosh gap va tobe ergash gapdan iborat (-sa, chunki, garchi, shuning uchun, toki).",
+        "Bog‘lovchisiz qo‘shma gapda qismlar ohang bilan bog‘lanib, orasiga vergul, nuqtali vergul, ikki nuqta yoki tire qo‘yiladi.",
+        "Uyushiq kesimli sodda gapni ikkita kesimli qo‘shma gap bilan adashtirmang (bitta ega vs har xil egalar)."
+      ],
+      "practicePrompt": "Bog‘langan, ergashgan va bog‘lovchisiz qo‘shma gaplarga 2 tadan misol yozib, har birining kesimlari va tinish belgisi sababini izohlang.",
+      "chapters": [
+        {
+          "timeSeconds": 0,
+          "label": "Sodda va qo‘shma gap farqi",
+          "explanation": "Sodda va qo‘shma gapni qanday ajratamiz?. Gap turini aniqlashning eng ishonchli yo‘li — undagi kesimlar va egalar sonini sanashdir. Diqqat: Bitta egaga tegishli ikkita kesim — uyushiq kesimli SODDA gap bo‘ladi!",
+          "highlights": [
+            "TAQQOSLASH:",
+            "Sodda:   \"Anvar kitobni o‘qidi va do‘stiga qaytardi.\" (1 ta ega = Anvar)",
+            "Qo‘shma: \"Anvar kitobni o‘qidi, do‘sti esa daftariga ko‘chirdi.\" (2 ta ega = qo‘shma)"
+          ]
+        },
+        {
+          "timeSeconds": 10,
+          "label": "Bog‘langan qo‘shma gaplar",
+          "explanation": "Teng bog‘lovchili qo‘shma gaplar. Qismlari grammatik jihatdan teng bo‘lib, bog‘lovchilar orqali mantiqan bog‘lanadi:",
+          "highlights": [
+            "3 TA MA’NO GURUHI:",
+            "1) Biriktiruv (va, hamda, ham): \"Shamol tindi va yomg‘ir boshlandi.\"",
+            "2) Zidlov (ammo, lekin, biroq): \"U shoshildi, lekin avtobus ketib bo‘lgan edi.\"",
+            "3) Ayiruv (yo, yoki, goh...goh): \"Goh quyosh chiqardi, goh bulut qoplardi.\""
+          ]
+        },
+        {
+          "timeSeconds": 20,
+          "label": "Ergashgan qo‘shma gap turlari",
+          "explanation": "Bosh gap va Ergash gap munosabati. Bir qismi ikkinchisiga mazmunan va grammatik jihatdan tobe bo‘lgan qo‘shma gap:",
+          "highlights": [
+            "ASOSIY TURLARI:",
+            "Sabab (chunki, shuning uchun): \"Havo sovudi, chunki qish yaqinlashdi.\"",
+            "Shart (-sa, agar):             \"Agar ko‘p mashq qilsangiz, muvaffaqiyatga erishasiz.\"",
+            "To‘siqsiz (garchi, -sa ham):   \"Garchi kech bo‘lsa ham, u darsini tugatdi.\""
+          ]
+        },
+        {
+          "timeSeconds": 30,
+          "label": "Bog‘lovchisiz qo‘shma gaplar",
+          "explanation": "Ohang orqali bog‘lanuvchi qo‘shma gaplar. Qismlar orasida maxsus bog‘lovchi bo‘lmasa-da, ma’noga qarab aniq tinish belgisi tanlanadi:",
+          "highlights": [
+            "TINISH BELGISINI TANLASH:",
+            "Vergul (,):       Ketma-ket voqealar — \"Tong otdi, qushlar sayray boshladi.\"",
+            "Ikki nuqta (:):   Sabab yoki izoh — \"U xursand edi: hamma misol to‘g‘ri chiqdi.\"",
+            "Tire (—):         Tez almashinuv/shart — \"Mehnat qilsang — rohat ko‘rasan.\""
+          ]
+        },
+        {
+          "timeSeconds": 40,
+          "label": "Vergul, tire, ikki nuqta qoidalari",
+          "explanation": "Vergul, Tire va Nuqtali vergul qachon qo‘yiladi?. Diktant va insholarda tinish belgilarini xatosiz qo‘yish uchun ushbu qoidalarni eslab qoling:",
+          "highlights": [
+            "MUHIM QOIDALAR:",
+            "• \"ammo, lekin, biroq\" dan OLDIN har doim vergul qo‘yiladi.",
+            "• \"chunki, shuning uchun, toki\" dan OLDIN vergul qo‘yiladi.",
+            "• Nuqtali vergul (;) — qismlar ichida o‘z vergullari ko‘p bo‘lganda ajratish uchun."
+          ]
+        },
+        {
+          "timeSeconds": 50,
+          "label": "Sintaktik tahlil va topshiriq",
+          "explanation": "Namuna tahlil va mustaqil topshiriq. Gapni tahlil qilish tartibi: 1) Kesimlarni topish  2) Bog‘lovchi vositani aniqlash  3) Turini aytish.",
+          "highlights": [
+            "NAMUNA VA UYGA VAZIFA:",
+            "\"Ilm insonni yuksaltiradi, chunki u tafakkurni kengaytiradi.\"",
+            "Tahlil: 2 ta grammatik asos + \"chunki\" ⇒ Sabab ergash gapli qo‘shma gap.",
+            "Topshiriq: Har bir qo‘shma gap turiga 2 tadan gap tuzib, belgilarini izohlang."
+          ]
+        }
+      ],
+      "sourceType": "upload",
+      "storedFileName": "ona-tili-qoshma-gap-punktuatsiya.mp4",
+      "originalFileName": "Ona_tili_Qoshma_gaplar_va_Tinish_belgilari.mp4",
+      "mimeType": "video/mp4",
+      "fileSize": 2228247,
+      "durationSeconds": 60,
+      "teacherName": "Gulnora Sadullayeva",
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "viewCount": 31
+    },
+    {
+      "id": "vid-study-feynman",
+      "title": "Darslarni tez va samarali o‘rganish: Feynman va Pomodoro",
+      "subject": "Umumiy",
+      "gradeLevel": "Barcha sinflar",
+      "description": "To‘liq qo‘llanma: Charchamasdan chuqur o‘rganishning ilmiy tasdiqlangan 4 ta tizimi — Faol eslash (Active Recall), Interval takrorlash (Spaced Repetition), Pomodoro (25/5) hamda Feynman usuli.",
+      "keyTakeaways": [
+        "Passiv qayta o‘qish o‘rniga «Faol eslash» (kitobni yopib xotiradan qaytarish) 3 baravar samarali.",
+        "Pomodoro usuli: 25 daqiqa chalg‘imasdan diqqat + 5 daqiqa haqiqiy tanaffus; 4 sikldan so‘ng 20 daqiqa dam.",
+        "Feynman usuli: mavzuni 10 yoshli bolaga tushuntirgandek oddiy tilda yozing — tutilgan joyingiz bo‘shliqni ko‘rsatadi.",
+        "Ebbinghaus egri chizig‘i: 1-kun, 3-kun, 7-kun va 21-kuni qisqa takrorlash uzoq muddatli xotiraga muhrlaydi.",
+        "SinfRejada eng yaxshi zanjir: Video dars → Shaxsiy konspekt → Kutubxona kitobi → Mahorat testi."
+      ],
+      "practicePrompt": "Bugun o‘rgangan bitta murakkab mavzungizni kitobga qaramasdan 5 ta oddiy jumlada daftarga (yoki o‘ngdagi konspektga) yozing va takrorlash kunlarini belgilang.",
+      "chapters": [
+        {
+          "timeSeconds": 0,
+          "label": "Passiv o‘qish tuzog‘i",
+          "explanation": "Nima uchun shunchaki o‘qib chiqish kam samara beradi?. Matnni ketma-ket 3–4 marta o‘qish yoki marker bilan chizish miyada «men buni bilaman» degan yolg‘on his uyg‘otadi. Imtihonda esa kitob bo‘lmagani uchun ma’lumotni xotiradan mustaqil chiqarish qiyinlashadi.",
+          "highlights": [
+            "ASOSIY FARQ:",
+            "Passiv o‘qish (ko‘z bilan ko‘rish)     →   15–20% esda qoladi",
+            "Faol eslash + amaliyot (sinab ko‘rish) →   80%+ uzoq muddatda saqlanadi!"
+          ]
+        },
+        {
+          "timeSeconds": 10,
+          "label": "Faol eslash (Active Recall)",
+          "explanation": "Active Recall: Kitobni yopib qayta tiklash. Har bir paragraf yoki video darsni tugatgach, darhol ekranga/kitobga qaramay o‘zingizni sinang:",
+          "highlights": [
+            "3 TA ODDIY QOIDA:",
+            "1) Mavzu tugagach bo‘sh qog‘ozga asosiy 3 ta formula yoki g‘oyani yozing.",
+            "2) So‘ng kitobni ochib nimalarni unutganingizni qizil qalamda to‘ldiring.",
+            "3) Xuddi shu mavzu bo‘yicha kamida 3–5 ta test yoki masala yeching."
+          ]
+        },
+        {
+          "timeSeconds": 20,
+          "label": "Pomodoro diqqat ritmi (25/5)",
+          "explanation": "Pomodoro texnikasi: 25 + 5 daqiqa ritmi. Miya 25–30 daqiqadan keyin charchay boshlaydi. Qisqa intervallar bilan 3 soat bemalol ishlash mumkin:",
+          "highlights": [
+            "4 BOSQICHLI SIKL:",
+            "1) Aniq maqsad qo‘ying (\"Diskriminantdan 5 ta masala yechaman\") va telefonsiz 25 daqiqa ishlang.",
+            "2) 5 daqiqa tanaffus: o‘rningizdan turing, suv iching (telefonga kirmang!).",
+            "3) 4 ta Pomodorodan keyin 20–25 daqiqalik katta dam oling."
+          ]
+        },
+        {
+          "timeSeconds": 30,
+          "label": "Feynman usuli (4 qadam)",
+          "explanation": "Chuqur tushunishning 4 qadami. Mashhur fizik Richard Feynman tavsiya qilgan va dunyo miqyosida eng samarali tan olingan usul:",
+          "highlights": [
+            "4 QADAM:",
+            "1. Mavzu nomini varaq tepasiga yozing.",
+            "2. Uni 10 yoshli ukangizga tushuntirgandek oddiy so‘zlar bilan yozib chiqing.",
+            "3. Tushuntirishda tutilib qolgan joyingiz — siz tushunmagan joy; darslikka qayting.",
+            "4. Murakkab atamalarni hayotiy misollar bilan almashtiring."
+          ]
+        },
+        {
+          "timeSeconds": 40,
+          "label": "Interval takrorlash (1-3-7-21)",
+          "explanation": "Unutmaslik formulasi: 1 — 3 — 7 — 21 kuni. Bir kunda 5 soat yodlagandan ko‘ra, bo‘lib-bo‘lib 15 daqiqadan takrorlash 4 baravar kuchliroq:",
+          "highlights": [
+            "TAKRORLASH JADVALI:",
+            "1-kun (bugun):  Mavzuni o‘rganish + shaxsiy konspekt yozish",
+            "3-kun:          5 daqiqa konspektni ko‘zdan kechirish va 2 ta test",
+            "7-kun va 21-kun: BSB/CHSB oldidan qisqa qayta eslash — xotiraga to‘liq muhrlanadi!"
+          ]
+        },
+        {
+          "timeSeconds": 50,
+          "label": "BSB/CHSB kunlik tayyorgarlik rejasi",
+          "explanation": "SinfReja bilan mukammal o‘quv zanjiri. Barcha bo‘limlarni bitta tizim sifatida ishlatsangiz natijangiz tezda ko‘tariladi:",
+          "highlights": [
+            "4 QADAMLI MUVAFFAQIYAT ZANJIRI:",
+            "1) «Video darslar» da mavzuni 10 daqiqada tushunib oling va konspekt yozing.",
+            "2) «Kutubxona» dagi to‘liq kitobdan chuqur qoidalarni mustahkamlang.",
+            "3) «Mahorat testlari» da bilimingizni tekshirib, «O‘zlashtirildi» tugmasini bosing!"
+          ]
+        }
+      ],
+      "sourceType": "upload",
+      "storedFileName": "samarali-oqish-feynman-pomodoro.mp4",
+      "originalFileName": "Samarali_oqish_Feynman_va_Pomodoro_usuli.mp4",
+      "mimeType": "video/mp4",
+      "fileSize": 2316230,
+      "durationSeconds": 60,
+      "teacherName": "Nilufar Maxmudova",
+      "uploadedByUserId": "usr-admin",
+      "uploadedByName": "Nilufar Maxmudova",
+      "uploadedByRole": "admin",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "viewCount": 71
+    }
+  ],
+  "videoStudyNotes": [
+    {
+      "videoId": "vid-math-quadratic",
+      "userId": "usr-stu-1",
+      "noteText": "",
+      "completed": false,
+      "updatedAt": "2026-12-15T16:03:12.319Z"
+    }
+  ],
+  "telegramLogs": [
+    {
+      "id": "tg-auto-mxr03ifi-0-xuw",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (8-A)",
+      "message": "🏫 *Smart School — 8-A hisoboti*\n📅 Sana: 2026-12-17 · 🚪 204-xona\n👩‍🏫 Sinf rahbari: Olimjon Karimov\n👥 O‘quvchilar: 4 nafar\n\n✅ *Davomat:* 100% qatnashish\n• Keldi: 4 | Kechikdi: 0 | Sababli: 0 | Kelmadi: 0\n\n✨ *Kelmaganlar:* Yo‘q (100% qatnashish)\n\n📚 *BSB / CHSB O‘zlashtirish:* 88% (5 baho)\n• Baholar soni: 9 ta qayd\n\n📝 *Uyga vazifalar:* 63% topshirildi (5/8)\n\n— _Smart School (8-A)_",
+      "sentAt": "2026-12-17 08:29",
+      "status": "pending",
+      "trigger": "auto",
+      "errorReason": "Telegram Bot tokeni kiritilmagan (Bot & Vaqt sozlamalarida token kiriting)."
+    },
+    {
+      "id": "tg-auto-mxr03ifi-1-kw1",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (9-B)",
+      "message": "🏫 *Smart School — 9-B hisoboti*\n📅 Sana: 2026-12-17 · 🚪 308-xona\n👩‍🏫 Sinf rahbari: Malika Raximova\n👥 O‘quvchilar: 2 nafar\n\n✅ *Davomat:* 50% qatnashish\n• Keldi: 1 | Kechikdi: 0 | Sababli: 1 | Kelmadi: 0\n\n⚠️ *Darsga kelmaganlar (1 nafar):*\n• Sevara Mirzayeva — Sababli\n\n📚 *BSB / CHSB O‘zlashtirish:* 90% (5 baho)\n• Baholar soni: 2 ta qayd\n\n📝 *Uyga vazifalar:* 100% topshirildi (2/2)\n\n— _Smart School (9-B)_",
+      "sentAt": "2026-12-17 08:29",
+      "status": "pending",
+      "trigger": "auto",
+      "errorReason": "Telegram Bot tokeni kiritilmagan (Bot & Vaqt sozlamalarida token kiriting)."
+    },
+    {
+      "id": "tg-wk-mxqcm7hc",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (Azizbek Qodirov)",
+      "message": "📘 *Haftalik ota-ona xulosasi · Azizbek Qodirov*\nSinf: 8-A\n\nAzizbekning bu haftalik umumiy o‘zlashtirishi 92% (5-baho darajasi), va barcha darslarga o‘z vaqtida qatnashdi.",
+      "sentAt": "2026-12-16 16:32",
+      "status": "sent",
+      "trigger": "manual"
+    },
+    {
+      "id": "tg-wk-mxqcfd3a",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (Azizbek Qodirov)",
+      "message": "📘 *Haftalik ota-ona xulosasi · Azizbek Qodirov*\nSinf: 8-A\n\nAzizbekning bu haftalik umumiy o‘zlashtirishi 92% (5-baho darajasi), va barcha darslarga o‘z vaqtida qatnashdi.",
+      "sentAt": "2026-12-16 16:26",
+      "status": "sent",
+      "trigger": "manual"
+    },
+    {
+      "id": "tg-auto-mxqb615s-0-wa9",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (8-A)",
+      "message": "🏫 *Smart School — 8-A hisoboti*\n📅 Sana: 2026-12-16 · 🚪 204-xona\n👩‍🏫 Sinf rahbari: Olimjon Karimov\n👥 O‘quvchilar: 4 nafar\n\n✅ *Davomat:* 100% qatnashish\n• Keldi: 3 | Kechikdi: 1 | Sababli: 0 | Kelmadi: 0\n\n✨ *Kelmaganlar:* Yo‘q (100% qatnashish)\n\n📚 *BSB / CHSB O‘zlashtirish:* 88% (5 baho)\n• Baholar soni: 9 ta qayd\n\n📝 *Uyga vazifalar:* 63% topshirildi (5/8)\n\n— _Smart School (8-A)_",
+      "sentAt": "2026-12-16 20:51",
+      "status": "sent",
+      "trigger": "auto"
+    },
+    {
+      "id": "tg-auto-mxqb615s-1-xd3",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (9-B)",
+      "message": "🏫 *Smart School — 9-B hisoboti*\n📅 Sana: 2026-12-16 · 🚪 308-xona\n👩‍🏫 Sinf rahbari: Malika Raximova\n👥 O‘quvchilar: 2 nafar\n\n✅ *Davomat:* 50% qatnashish\n• Keldi: 1 | Kechikdi: 0 | Sababli: 1 | Kelmadi: 0\n\n⚠️ *Darsga kelmaganlar (1 nafar):*\n• Sevara Mirzayeva — Sababli\n\n📚 *BSB / CHSB O‘zlashtirish:* 90% (5 baho)\n• Baholar soni: 2 ta qayd\n\n📝 *Uyga vazifalar:* 100% topshirildi (2/2)\n\n— _Smart School (9-B)_",
+      "sentAt": "2026-12-16 20:51",
+      "status": "sent",
+      "trigger": "auto"
+    },
+    {
+      "id": "tg-auto-mxozehe8-0-spe",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (8-A)",
+      "message": "🏫 *Smart School — 8-A hisoboti*\n📅 Sana: 2026-12-15 · 🚪 204-xona\n👩‍🏫 Sinf rahbari: Olimjon Karimov\n👥 O‘quvchilar: 4 nafar\n\n✅ *Davomat:* 100% qatnashish\n• Keldi: 3 | Kechikdi: 1 | Sababli: 0 | Kelmadi: 0\n\n✨ *Kelmaganlar:* Yo‘q (100% qatnashish)\n\n📚 *BSB / CHSB O‘zlashtirish:* 88% (5 baho)\n• Baholar soni: 9 ta qayd\n\n📝 *Uyga vazifalar:* 63% topshirildi (5/8)\n\n— _Smart School (8-A)_",
+      "sentAt": "2026-12-15 22:34",
+      "status": "sent",
+      "trigger": "auto"
+    },
+    {
+      "id": "tg-auto-mxozehe8-1-f1w",
+      "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6 (9-B)",
+      "message": "🏫 *Smart School — 9-B hisoboti*\n📅 Sana: 2026-12-15 · 🚪 308-xona\n👩‍🏫 Sinf rahbari: Malika Raximova\n👥 O‘quvchilar: 2 nafar\n\n✅ *Davomat:* 50% qatnashish\n• Keldi: 1 | Kechikdi: 0 | Sababli: 1 | Kelmadi: 0\n\n⚠️ *Darsga kelmaganlar (1 nafar):*\n• Sevara Mirzayeva — Sababli\n\n📚 *BSB / CHSB O‘zlashtirish:* 90% (5 baho)\n• Baholar soni: 2 ta qayd\n\n📝 *Uyga vazifalar:* 100% topshirildi (2/2)\n\n— _Smart School (9-B)_",
+      "sentAt": "2026-12-15 22:34",
+      "status": "sent",
+      "trigger": "auto"
+    }
+  ],
+  "telegramConfig": {
+    "botToken": "",
+    "chatId": "",
+    "groupLink": "https://t.me/+wdDxU7Cz7rJlMDk6",
+    "autoDispatchEnabled": true,
+    "dispatchTime": "08:00",
+    "timezone": "Asia/Tashkent",
+    "dispatchMode": "per_class",
+    "includeAttendance": true,
+    "includeGrades": true,
+    "includeAbsentees": true,
+    "lastDispatchedDate": "2026-12-17"
+  },
+  "monthlyTestConfig": {
+    "autoRefreshEnabled": true,
+    "lastGeneratedMonth": "2026-12",
+    "dayOfMonth": 1,
+    "testsPerSubjectCount": 4
+  },
+  "auditLogs": [
+    {
+      "id": "aud-mxqcm7hc-58459b",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "PARENT_WEEKLY_DIGEST_SENT",
+      "targetType": "student",
+      "targetId": "stu-1",
+      "details": "Azizbek Qodirov uchun haftalik tushunarli xulosa yuborildi (Push + Telegram).",
+      "createdAt": "2026-12-16 16:32:19",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcm6tp-6abaf9",
+      "actorUserId": "usr-stu-1",
+      "actorName": "Azizbek Qodirov",
+      "actorRole": "student",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-stu-1",
+      "details": "azizbek@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:32:18",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcm6rm-471e37",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:32:18",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqclico-542a71",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "GRADE_DELETE",
+      "targetType": "grade",
+      "targetId": "grd-mxqclfwj-a9d477",
+      "details": "Azizbek Qodirov · Matematika (FB) 10/10 o‘chirildi.",
+      "createdAt": "2026-12-16 16:31:46",
+      "ip": "169.254.169.126"
+    },
+    {
+      "id": "aud-mxqclfwk-0104c4",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "GRADE_CREATE",
+      "targetType": "grade",
+      "targetId": "grd-mxqclfwj-a9d477",
+      "details": "Azizbek Qodirov · Matematika (FB): 10/10",
+      "createdAt": "2026-12-16 16:31:43",
+      "ip": "169.254.169.126"
+    },
+    {
+      "id": "aud-mxqchd2c-0a5962",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:28:33",
+      "ip": "169.254.169.126"
+    },
+    {
+      "id": "aud-mxqcfd3a-b75181",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "PARENT_WEEKLY_DIGEST_SENT",
+      "targetType": "student",
+      "targetId": "stu-1",
+      "details": "Azizbek Qodirov uchun haftalik tushunarli xulosa yuborildi (Push + Telegram).",
+      "createdAt": "2026-12-16 16:26:59",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcfcg9-921ca2",
+      "actorUserId": "usr-stu-1",
+      "actorName": "Azizbek Qodirov",
+      "actorRole": "student",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-stu-1",
+      "details": "azizbek@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:59",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcfcem-d3c136",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:59",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcf7ck-948362",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "EARLY_WARNING_SCAN",
+      "targetType": "classroom",
+      "targetId": "cls-8a",
+      "details": "Erta ogohlantirish tekshiruvi: 0 ta xavf aniqlandi, 0 ta yangi xabarnoma yaratildi.",
+      "createdAt": "2026-12-16 16:26:52",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcf7b3-873b02",
+      "actorUserId": "usr-parent-1",
+      "actorName": "Shaxnoza Qodirova",
+      "actorRole": "parent",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-parent-1",
+      "details": "otaona@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:52",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcf79l-fff352",
+      "actorUserId": "usr-stu-1",
+      "actorName": "Azizbek Qodirov",
+      "actorRole": "student",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-stu-1",
+      "details": "azizbek@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:52",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcf77w-ffbf2a",
+      "actorUserId": "usr-tch-2",
+      "actorName": "Malika Raximova",
+      "actorRole": "teacher",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-tch-2",
+      "details": "malika@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:52",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcf763-fcb23e",
+      "actorUserId": "usr-tch-1",
+      "actorName": "Olimjon Karimov",
+      "actorRole": "teacher",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-tch-1",
+      "details": "olimjon@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:52",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqcf743-481c2b",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:26:52",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbr7jc-b5c30b",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "GRADE_DELETE",
+      "targetType": "grade",
+      "targetId": "grd-mxqbr1k5-e1d9ec",
+      "details": "Azizbek Qodirov · Matematika (FB) 9/10 o‘chirildi.",
+      "createdAt": "2026-12-16 16:08:13",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbr7iu-1ad251",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:08:13",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbr1k5-be5d2e",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "GRADE_BATCH_CREATE",
+      "targetType": "classroom",
+      "targetId": "cls-8a",
+      "details": "8-A · Matematika (FB): 1 nafar o‘quvchi tezkor baholandi.",
+      "createdAt": "2026-12-16 16:08:05",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbr1jq-069b5c",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "ATTENDANCE_MARK_ALL",
+      "targetType": "classroom",
+      "targetId": "cls-8a",
+      "details": "2026-12-16 sanasida 4 nafar o‘quvchi \"Hamma keldi\" deb belgilandi.",
+      "createdAt": "2026-12-16 16:08:05",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbr1j3-60a79a",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:08:05",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbqvhf-4d33e4",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "CERTIFICATE_PDF_EXPORT",
+      "targetType": "student",
+      "targetId": "stu-1",
+      "details": "Azizbek Qodirov uchun rasmiy o‘qish joyidan PDF ma’lumotnoma yuklab olindi.",
+      "createdAt": "2026-12-16 16:07:57",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-mxqbqvfu-f43926",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "AUTH_LOGIN",
+      "targetType": "user",
+      "targetId": "usr-admin",
+      "details": "admin@sinfreja.uz tizimga kirdi.",
+      "createdAt": "2026-12-16 16:07:57",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "aud-seed-1",
+      "actorUserId": "usr-admin",
+      "actorName": "Nilufar Maxmudova",
+      "actorRole": "admin",
+      "action": "SYSTEM_INIT",
+      "targetType": "school",
+      "targetId": "sch-1",
+      "details": "Smart School tizimi va xavfsiz audit jurnali ishga tushirildi.",
+      "createdAt": "2026-12-16 08:00"
+    }
+  ],
+  "substitutions": [
+    {
+      "id": "sub-seed-1",
+      "classroomId": "cls-8a",
+      "lessonDate": "2026-12-16",
+      "period": 3,
+      "subject": "Ingliz tili",
+      "originalTeacher": "Dilnoza Tursunova",
+      "substituteTeacher": "Gulnora Sadullayeva",
+      "reason": "Metodik seminar sababli dars almashtirish (zamena)",
+      "createdAt": "2026-12-16 07:45",
+      "createdBy": "Nilufar Maxmudova"
+    }
+  ],
+  "curriculumPlans": [
+    {
+      "id": "ktp-1",
+      "classroomId": "cls-8a",
+      "subject": "Matematika",
+      "quarter": 2,
+      "lessonNumber": 1,
+      "topic": "Kvadrat tenglamalar va diskriminant usuli",
+      "plannedDate": "2026-12-16",
+      "status": "completed",
+      "homework": "143-bet, 20–23 misollar"
+    },
+    {
+      "id": "ktp-2",
+      "classroomId": "cls-8a",
+      "subject": "Matematika",
+      "quarter": 2,
+      "lessonNumber": 2,
+      "topic": "Viyet teoremasi va uning tatbiqlari",
+      "plannedDate": "2026-12-19",
+      "status": "planned",
+      "homework": "149-bet, 9–12 misollar"
+    },
+    {
+      "id": "ktp-3",
+      "classroomId": "cls-8a",
+      "subject": "Fizika",
+      "quarter": 2,
+      "lessonNumber": 1,
+      "topic": "Nyutonning ikkinchi va uchinchi qonunlari",
+      "plannedDate": "2026-12-16",
+      "status": "completed",
+      "homework": "113-bet, 6–8 masalalar"
+    }
+  ],
+  "parentMessages": [
+    {
+      "id": "pmsg-1",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "senderUserId": "usr-parent",
+      "senderName": "Qodirovlar oilasi",
+      "senderRole": "parent",
+      "recipientTeacherName": "Olimjon Karimov",
+      "text": "Assalomu alaykum ustoz! Azizbekning BSB tayyorgarligi bo‘yicha qo‘shimcha mashg‘ulot qachon bo‘ladi?",
+      "createdAt": "2026-12-16 09:15",
+      "read": true
+    },
+    {
+      "id": "pmsg-2",
+      "studentId": "stu-1",
+      "studentName": "Azizbek Qodirov",
+      "classroomId": "cls-8a",
+      "senderUserId": "usr-teacher-1",
+      "senderName": "Olimjon Karimov",
+      "senderRole": "teacher",
+      "recipientTeacherName": "Qodirovlar oilasi",
+      "text": "Va alaykum assalom! Payshanba kuni soat 14:30 da 204-xonada BSB konsultatsiyasi bo‘ladi.",
+      "createdAt": "2026-12-16 09:40",
+      "read": false
+    }
+  ],
+  "examEvents": [
+    {
+      "id": "exm-1",
+      "classroomId": "cls-8a",
+      "subject": "Matematika",
+      "title": "2-chorak BSB nazorat ishi",
+      "examDate": "2026-12-22",
+      "examTime": "09:25",
+      "room": "204-xona",
+      "examType": "bsb",
+      "notes": "Kvadrat tenglamalar va Viyet teoremasi mavzulari bo‘yicha",
+      "createdBy": "Olimjon Karimov"
+    },
+    {
+      "id": "exm-2",
+      "classroomId": "cls-8a",
+      "subject": "Fizika",
+      "title": "Choraklik CHSB imtihoni",
+      "examDate": "2026-12-26",
+      "examTime": "10:20",
+      "room": "204-xona",
+      "examType": "chsb",
+      "notes": "Dinamika va energiya saqlanish qonuni",
+      "createdBy": "Malika Raximova"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "studentId": "stu-1",
+      "title": "Tuman Matematika Olimpiadasi — 1-o‘rin",
+      "category": "olimpiada",
+      "awardLevel": "tuman",
+      "date": "2026-11-18",
+      "description": "8-sinflar o‘rtasida tuman bosqichi g‘olibi, 96/100 ball.",
+      "verifiedBy": "Olimjon Karimov"
+    },
+    {
+      "id": "ach-2",
+      "studentId": "stu-2",
+      "title": "Respublika “Yosh kitobxon” tanlovi — Faxriy yorliq",
+      "category": "ijod",
+      "awardLevel": "viloyat",
+      "date": "2026-10-25",
+      "description": "Badiiy adabiyot tahlili bo‘yicha viloyat bosqichida faol ishtirok.",
+      "verifiedBy": "Gulnora Sadullayeva"
+    }
+  ],
+  "studyPlans": [],
+  "moodCheckins": [
+    {
+      "id": "mood-seed-1",
+      "studentId": "stu-1",
+      "classroomId": "cls-8a",
+      "weekKey": "2026-W51",
+      "mood": 5,
+      "note": "Test kayfiyat yangilanishi",
+      "createdAt": "2026-12-16 16:32"
+    },
+    {
+      "id": "mood-seed-2",
+      "studentId": "stu-2",
+      "classroomId": "cls-8a",
+      "weekKey": "2026-W51",
+      "mood": 5,
+      "createdAt": "2026-12-16 09:10"
+    },
+    {
+      "id": "mood-seed-3",
+      "studentId": "stu-3",
+      "classroomId": "cls-8a",
+      "weekKey": "2026-W51",
+      "mood": 3,
+      "createdAt": "2026-12-16 09:20"
+    }
+  ],
+  "activeClassroomId": "cls-8a",
+  "bsbChsbMigrated": true,
+  "demoBsbChsbV2Seeded": true,
+  "classChatMultiSeeded": true,
+  "strictSameClassRestored": true,
+  "seedLibraryBooksV1Seeded": true,
+  "seedFictionBooksV2Seeded": true,
+  "seedVideoLessonsV1Seeded": true,
+  "seedVideoLessonsV2TextSeeded": true,
+  "daily8amReportScheduleV1Seeded": true
+}
